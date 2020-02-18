@@ -1,0 +1,13 @@
+Welcome to the ideastockexchange wiki!
+
+1) Allow users to submit potential: Costs, Benefits, or Risks (CBRs) for each government policy. 
+2) We will then help users outline pro/con arguments why these CBRs are more or less likely. 
+3) We'll then design a web forum that allows users to evaluate these arguments. 
+4) Next, we link the assumed likelihood of each CBR with the result of our evaluation. 
+5) Next, we add all the benefits and subtract all the costs. 
+
+This will generate a total societal profit for each policy, that we can use to compare different plans. 
+
+The only thing we have to get right is weighing the evidence that the individual cost, benefits, or risks are more or less likely. Luckily we have thousands of years of logic and science to help us identify lousy logic, recognize bias. We also have developed processes and procedures that help us mediate and resolve conflict, with those people on each side who are willing to follow the data. 
+
+I have this website devoted to the project: https://sites.google.com/view/electronic-democracy/content

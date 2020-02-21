@@ -1,0 +1,3 @@
+We need a political party that "organizes our powers" by developing processes that can mediate between competing principles. These processes will use objective criteria to identify when some principles should be used more, and when they should be used less. This is much better than alternating between extremist who can only see the benefits of their side and the costs of the other side. 
+
+The goal of this GitHub is to build the oppe source web forum that powers this movement. 

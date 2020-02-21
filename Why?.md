@@ -1,0 +1,5 @@
+It would be unwise to run Wikipedia exactly like a pure direct-democracy. For example, Wikipedia should not ask everyone pick a side for every wording change to every article. Obviously, Wikipedia allows each individual to try to advance the collective intelligence when and how they desire. Similarly, the public doesn’t have enough time to learn about and vote on every issue. Individuals should be able to advance the public understanding of the best path forward, as best they can, however they see fit, similar to Wikipedia.
+
+You simply can’t fit everyone in a room, to thoroughly debate, every issue all the time. Those who design democracies address the limited resources problem by having the public chose representatives. This was their only choice, because the technology to support crowd-sourcing of democracy didn’t exist.
+
+We have no problem with representative democracy. We just want political parties that puts data first, and follow data when it can be used to illuminate the best path forward.

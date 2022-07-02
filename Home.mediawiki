@@ -2,7 +2,19 @@ Welcome to the Idea Stock Exchange wiki!
 
 I look forward to working with you in accomplishing the following:
 
-# Allow users to submit potential: 
+# For each belief, allow users to submit potential: 
+## reasons to agree or 
+## disagree. 
+
+For example, when authors respond to each other, we shouldn't have to read every book and keep track of all the arguments in our heads. If David Hume disagreed with Socrates, we should see Socrates' argument with Hume's argument as a reason to disagree. 
+
+This would be organizing and linking arguments in such a way that if you strengthen one argument, you strengthen all the conclusions that are built on this argument. Some people call this a semantic web, where linkages are made between the concepts. We would brainstorm "better ways of saying the same thing" and "first recorded instance" of each concept. 
+
+These concepts would be grouped together, and typically represented by the highest performing "best way of saying the same thing." These arguments would be placed into separate columns, and sorted by their performance by the following criteria. 
+
+We will allow users to classify supporting and weakening evidence as reasons the belief is true (logically valid, or replicable), important (likely to result in significant costs or benefit). 
+
+We will allow users to clasify these arguments as reasons arguments arereasons will be categorized 
 ## Costs, 
 ## Benefits, or 
 ## Risks (CBRs) for each idea (e.g., government policy). 

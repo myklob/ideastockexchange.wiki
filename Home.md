@@ -2,9 +2,9 @@ Welcome to the **Idea Stock Exchange** wiki!
 
 I look forward to working with you in accomplishing the following:
 
-# For each belief, allow users to submit potential: 
-## reasons to agree or 
-## disagree. 
+For each belief, allow users to submit potential: 
+1. reasons to agree or 
+2. disagree. 
 
 For example, when authors respond to each other, we shouldn't have to read every book and keep track of all the arguments in our heads. If David Hume disagreed with Socrates, we should see Socrates' argument with Hume's argument as a reason to disagree. 
 

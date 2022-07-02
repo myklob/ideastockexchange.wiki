@@ -15,13 +15,13 @@ These concepts would be grouped together and typically represented by the highes
 We will allow users to classify supporting and weakening evidence as reasons the belief is true (logically valid, or replicable), important (likely to result in significant costs or benefit). 
 
 We will allow users to classify these arguments as reasons arguments are reasons will be categorized 
-## Costs, 
-## Benefits, or 
-## Risks (CBRs) for each idea (e.g., government policy). 
-# We will then help users outline pro/con arguments why these CBRs are more or less likely. 
-# We'll then design a web forum that allows users to evaluate these arguments. 
-# Next, we link the assumed likelihood of each CBR with the result of our evaluation. 
-# Next, we add all the benefits and subtract all the costs. 
+Costs, 
+Benefits, or 
+Risks (CBRs) for each idea (e.g., government policy). 
+We will then help users outline pro/con arguments why these CBRs are more or less likely. 
+We'll then design a web forum that allows users to evaluate these arguments. 
+Next, we link the assumed likelihood of each CBR with the result of our evaluation. 
+Next, we add all the benefits and subtract all the costs. 
 
 This will generate a total societal profit for each policy that we can use to compare different plans. 
 

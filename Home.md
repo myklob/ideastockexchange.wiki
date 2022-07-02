@@ -1,4 +1,4 @@
-Welcome to the Idea Stock Exchange wiki!
+Welcome to the **Idea Stock Exchange** wiki!
 
 I look forward to working with you in accomplishing the following:
 

@@ -2,7 +2,10 @@ Welcome to the Idea Stock Exchange wiki!
 
 I look forward to working with you in accomplishing the following:
 
-# Allow users to submit potential: Costs, Benefits, or Risks (CBRs) for each government policy. 
+# Allow users to submit potential: 
+## Costs, 
+## Benefits, or 
+## Risks (CBRs) for each idea (e.g., government policy). 
 # We will then help users outline pro/con arguments why these CBRs are more or less likely. 
 # We'll then design a web forum that allows users to evaluate these arguments. 
 # Next, we link the assumed likelihood of each CBR with the result of our evaluation. 

@@ -6,7 +6,7 @@ For each belief, allow users to submit potential:
 1. reasons to agree or 
 2. disagree. 
 
-For example, when authors respond to each other, we shouldn't have to read every book and keep track of all the arguments in our heads. If David Hume disagreed with Socrates, we should see Socrates' argument with Hume's argument as a reason to disagree. 
+_For example, when authors respond to each other, we shouldn't have to read every book and keep track of all the arguments in our heads. If David Hume disagreed with Socrates, we would see Socrates' argument at the top of a page with Hume's argument in a column of reasons to disagree._
 
 This would be organizing and linking arguments in such a way that if you strengthen one argument, you strengthen all the conclusions that are built on this argument. Some people call this a semantic web, where linkages are made between the concepts. We would brainstorm "better ways of saying the same thing" and "first recorded instance" of each concept. 
 

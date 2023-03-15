@@ -20,12 +20,8 @@ In mathematical terms, the Equivalency score (ES) between two arguments A and B 
 ES(A,B) = w_ces * CES(A,B) + w_ues * UES(A,B)
 where w_ces and w_ues are the multipliers for the CES and UES, respectively, and are determined by the VCA. The CES and UES are calculated using semantic similarity metrics and machine learning algorithms, as well as user-generated pro/con reasons.
 
-Here's an example algorithm that generates a list of similar sentences sorted by similarity score:
-1. Define the two sentences to compare: Sentence1 and Sentence2
-2. Define a function to calculate the similarity score between two sentences using a natural language processing (NLP) library, such as spaCy or NLTK. 
-3. Create an empty list to hold the similar sentences.
-4. Loop through a list of sentences to compare against Sentence1, calculating their similarity score and appending them to the similar sentences list. 
-6. Return the sorted list of similar sentences to the user for them to choose from. For example:
+## Semantic Similarity Metric (SSM)
+We'll use the spacy library to generate document vectors and calculate the cosine similarity between them.
 
 ```python
 import spacy
@@ -41,4 +37,26 @@ def ssm_score(statement1, statement2):
     doc2 = nlp(statement2)
     
     return doc1.similarity(doc2)
+```
+## Equivalency Score Calculation
+This algorithm combines the SSM score and user-generated scores to calculate an overall Equivalency score.
+```python
+def equivalency_score(statement1, statement2, user_scores):
+    """
+    Calculates the Equivalency score between two statements
+    """
+    # Calculate the SSM score between the two statements
+    ssm = ssm_score(statement1, statement2)
+    
+    # Calculate the user-generated score (if any)
+    if user_scores:
+        user_score = sum(user_scores) / len(user_scores)
+    else:
+        user_score = 0
+    
+    # Calculate the overall Equivalency score, weighting each score by the Validity Comparison Argument (VCA) multiplier
+    vca_multiplier = 0.8 # example value, can be adjusted based on performance of VCA argument
+    equivalency_score = (ssm * (1 - vca_multiplier)) + (user_score * vca_multiplier)
+    
+    return equivalency_score
 ```

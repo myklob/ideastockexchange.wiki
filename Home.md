@@ -26,3 +26,19 @@ Here's an example algorithm that generates a list of similar sentences sorted by
 3. Create an empty list to hold the similar sentences.
 4. Loop through a list of sentences to compare against Sentence1, calculating their similarity score and appending them to the similar sentences list. 
 6. Return the sorted list of similar sentences to the user for them to choose from. For example:
+
+```python
+import spacy
+
+# Load the English language model in spacy
+nlp = spacy.load("en_core_web_md")
+
+def ssm_score(statement1, statement2):
+    """
+    Calculates the semantic similarity score between two statements using cosine similarity
+    """
+    doc1 = nlp(statement1)
+    doc2 = nlp(statement2)
+    
+    return doc1.similarity(doc2)
+```

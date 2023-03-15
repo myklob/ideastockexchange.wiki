@@ -20,7 +20,7 @@ In mathematical terms, the Equivalency score (ES) between two arguments A and B 
 ES(A,B) = w_ces * CES(A,B) + w_ues * UES(A,B)
 where w_ces and w_ues are the multipliers for the CES and UES, respectively, and are determined by the VCA. The CES and UES are calculated using semantic similarity metrics and machine learning algorithms, as well as user-generated pro/con reasons.
 
-## Semantic Similarity Metric (SSM)
+### Semantic Similarity Metric (SSM)
 We'll use the spacy library to generate document vectors and calculate the cosine similarity between them.
 
 ```python
@@ -38,7 +38,7 @@ def ssm_score(statement1, statement2):
     
     return doc1.similarity(doc2)
 ```
-## Equivalency Score Calculation
+### Equivalency Score Calculation
 This algorithm combines the SSM score and user-generated scores to calculate an overall Equivalency score.
 ```python
 def equivalency_score(statement1, statement2, user_scores):

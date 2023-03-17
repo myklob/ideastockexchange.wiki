@@ -276,3 +276,31 @@ for argument in flagged_arguments:
     # Store the argument and its logical fallacy score
     argument_scores[argument] = {'score': argument_score, 'confidence_interval': confidence_interval}
 ```
+
+Here is code for YourFallacyDetector: 
+
+```Python
+import re
+
+class YourFallacyDetector:
+    
+    def __init__(self):
+        self.fallacies = {
+            'ad hominem': ['ad hominem', 'personal attack', 'poisoning the well'],
+            'appeal to authority': ['appeal to authority', 'argument from authority'],
+            'red herring': ['red herring', 'diversion', 'smoke screen'],
+            'false cause': ['false cause', 'post hoc ergo propter hoc', 'correlation vs causation']
+        }
+        
+        self.patterns = {}
+        for fallacy, keywords in self.fallacies.items():
+            self.patterns[fallacy] = re.compile(r'\b(?:%s)\b' % '|'.join(keywords), re.IGNORECASE)
+    
+    def detect_fallacy(self, text):
+        results = {}
+        for fallacy, pattern in self.patterns.items():
+            match = pattern.search(text)
+            if match:
+                results[fallacy] = match.group()
+        return results
+```

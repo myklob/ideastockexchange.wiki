@@ -304,3 +304,25 @@ class YourFallacyDetector:
                 results[fallacy] = match.group()
         return results
 ```
+
+With this code, you can call the detect_fallacy method on any piece of text and it will return a dictionary of detected fallacies and the specific keyword that triggered the detection. For example:
+
+```scss
+detector = YourFallacyDetector()
+
+text = "You can't trust anything he says because he's a convicted criminal."
+results = detector.detect_fallacy(text)
+print(results)  # {'ad hominem': 'convicted criminal'}
+
+text = "Dr. Smith said it, so it must be true."
+results = detector.detect_fallacy(text)
+print(results)  # {'appeal to authority': 'Dr. Smith'}
+
+text = "I know I made a mistake, but what about all the good things I've done for the company?"
+results = detector.detect_fallacy(text)
+print(results)  # {'red herring': 'what about all the good things I\'ve done for the company'}
+
+text = "I wore my lucky socks, and then we won the game, so my socks must have caused the win."
+results = detector.detect_fallacy(text)
+print(results)  # {'false cause': 'my socks'}
+```

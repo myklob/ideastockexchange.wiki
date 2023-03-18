@@ -38,3 +38,6 @@ The US founding fathers believed in the power of well-constructed systems to sol
 The Declaration of Independence asserts that countries should be structured in a way that promotes safety and happiness for its citizens. This means that the way government is organized and operates can have a significant impact on the well-being of the people.
 
 At our Policy Analysis Algorithm, we use this same approach to develop a set of rules and procedures for analyzing policy proposals. By evaluating proposals based on factors such as cost, benefits, logical arguments, and scientific evidence, we aim to provide insights into which policies are most likely to promote safety and happiness for the greatest number of people.
+
+# Pragmatic Democracy 
+The notion that optimal policies are identified by a community of knowledgeable and logical individuals with the requisite education, intelligence, and resources to conduct thorough research. The aim is to pinpoint policies that are most efficient in terms of producing greater benefits while minimizing costs and risks, based on evidence and data. In other words, the community collaborates to identify policies that are pragmatic and viable, and that will generate the greatest favorable effects on society.

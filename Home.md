@@ -343,24 +343,28 @@ This score measures the degree to which a belief has been verified from various 
 To calculate this score, we assess the relative strength of each "evidence" proposed as reasons to strengthen or weaken a belief. The score considers the quantity and similarity of scenarios tested, the number of replications, and the degree of similarity. The score also considers the quality of the studies or evidence, including bias, methodology, and sample size.
 ## Evidence Source Independence Weighting (ESIW)
 This weighting is a critical component of our evaluation process that helps us determine the reliability of different types of evidence. Our weighting algorithm assigns scores to each type of evidence based on their level of independence.
+
 To ensure transparency, we have implemented two separate pro-con arguments with up/down votes and other measures to promote and measure the quality of arguments. This helps us determine our confidence level in the appropriateness of the chosen category for each piece of evidence.
+
 The reliability rankings of different types of evidence, sorted from most to least reliable (based on our current scoring system), are as follows:
-Statistics and Data with links to sources
-Formal scientific studies and results from experiments or trials (Meta-analysis, Systematic review, Randomized controlled trial (double-blind, single-blind), Cohort study
-Case-control study, Cross-sectional study, Longitudinal study, Observational study, Correlational study, Experimental study, and Quasi-experimental study. Each should have links to the published results.)
-Proposed historical trends (with references to data from history)
+
+1) Statistics and Data with links to sources
+2) Formal scientific studies and results from experiments or trials (Meta-analysis, Systematic review, Randomized controlled trial (double-blind, single-blind), Cohort study
+3) Case-control study, Cross-sectional study, Longitudinal study, Observational study, Correlational study, Experimental study, and Quasi-experimental study. Each should have links to the published results.)
+4) Proposed historical trends (with references to data from history)
 Expert testimony from relevant authorities, official documents, reports, and published claims (with evidence to support the causal relationships)
-Expert and social media claims
-Personal experience or anecdotal evidence
-Common sense or logical reasoning
-Analogies or metaphors
-Cultural or social norms
-Intuition or gut feeling (based on evolved or adaptive ethics and morals)
-News articles or media reports
-Survey data or public opinion polls
-Eye-witness testimony
+5) Expert and social media claims
+6) Personal experience or anecdotal evidence
+7) Common sense or logical reasoning
+8) Analogies or metaphors
+9) Cultural or social norms
+10) Intuition or gut feeling (based on evolved or adaptive ethics and morals)
+11) News articles or media reports
+12) Survey data or public opinion polls
+13) Eye-witness testimony
 Visual evidence such as photographs or videos
-Historical artifacts or documents
+14) Historical artifacts or documents
+
 Rest assured, we'll show you our math and provide complete transparency throughout our evaluation process, so you can understand how each piece of evidence is weighted and the impact it has on our overall conclusion. 
 ## Evidence Replication Quantity (ERQ)
 Used to account for the number of times a study or experiment has been replicated. 

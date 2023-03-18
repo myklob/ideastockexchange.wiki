@@ -28,3 +28,13 @@ Another dimension we should evaluate is to what degree the media's arguments are
 Similar to an object moving in space, an argument has directions, validity, and popularity. While popularity is less important, it is still essential to understand what media is currently being used to convince the most people.
 
 Therefore, in addition to understanding the direction a book is pointing the reader and the validity of the arguments presented, we also need to know how many copies the book has sold and other ways of measuring its influence.
+
+# What We Do: Policy Analysis Algorithm
+
+An algorithm is a set of rules or procedures used to solve complex problems.
+
+The US founding fathers believed in the power of well-constructed systems to solve difficult problems. They wanted to create a government structure that would ensure the principles of "Life, Liberty, and the pursuit of Happiness." The US Constitution is the embodiment of this belief and provides a framework for good governance.
+
+The Declaration of Independence asserts that countries should be structured in a way that promotes safety and happiness for its citizens. This means that the way government is organized and operates can have a significant impact on the well-being of the people.
+
+At our Policy Analysis Algorithm, we use this same approach to develop a set of rules and procedures for analyzing policy proposals. By evaluating proposals based on factors such as cost, benefits, logical arguments, and scientific evidence, we aim to provide insights into which policies are most likely to promote safety and happiness for the greatest number of people.

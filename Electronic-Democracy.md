@@ -59,3 +59,11 @@ For example, the scientific process involves formulating hypotheses based on obs
 Unfortunately, many political parties and special interest groups rely on ineffective processes, such as campaign contributions and TV commercials that oversimplify and misrepresent government actions. Instead, we need to move beyond political dogma and promote processes that produce good results and help us solve complex problems.
 
 Democracy is a system for processing conflicts in which outcomes depend on the actions of participants, but no single force controls what occurs and its outcomes. By focusing on effective processes rather than political dogma, we can build a better society that promotes the common good.
+
+#Promoting Process-Based Politics
+
+Rather than preaching political dogma, political parties should focus on supporting proven algorithms, processes, and rules that promote better thinking, debate, reasoning, and conclusions. These processes could include separation of powers, the scientific method, cost-benefit analysis, logic validation, bias removal, methods used in conflict resolution, voting reform, quality promotion, transparency, and deliberative democracy.
+
+We need political parties to function as groups and organizations that compete with each other to promote better policies and demote bad policies. They should find solutions that work for everyone and set aside issues that will never be resolved in ways that promote peace, encourage dialogue and understanding, and leave everyone involved in the process satisfied.
+
+The aim of this GitHub is to build an open-source forum that facilitates this process-based politics.

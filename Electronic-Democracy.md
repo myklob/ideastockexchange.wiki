@@ -47,3 +47,15 @@ The notion that optimal policies are identified by a community of knowledgeable 
 We require a political party that can effectively manage and balance competing principles. This involves establishing processes that utilize objective criteria to determine when certain principles should be prioritized over others. Such an approach is more effective than the current tendency to alternate between extreme viewpoints that only consider the benefits of one side and the costs of the other.
 
 The aim of this GitHub repository is to develop an open-source web forum to support this movement.
+
+#Moving Beyond Political Dogma
+
+Many political debates center around conflicting principles and ideologies, such as big government versus small government or justice versus mercy. However, history has shown us that simply promoting a particular political dogma or principle is not always effective in solving complex problems.
+
+Instead, we need to focus on developing effective processes that can mediate between competing principles and produce good results. Processes can help us identify objective criteria for decision-making, root out corruption and bribery, and promote domestic tranquility by ensuring our common defense.
+
+For example, the scientific process involves formulating hypotheses based on observation, testing deductions through experimentation and measurement, and refining hypotheses based on experimental findings. Similarly, democracies rely on constitutions that outline processes for achieving principles such as justice and liberty.
+
+Unfortunately, many political parties and special interest groups rely on ineffective processes, such as campaign contributions and TV commercials that oversimplify and misrepresent government actions. Instead, we need to move beyond political dogma and promote processes that produce good results and help us solve complex problems.
+
+Democracy is a system for processing conflicts in which outcomes depend on the actions of participants, but no single force controls what occurs and its outcomes. By focusing on effective processes rather than political dogma, we can build a better society that promotes the common good.

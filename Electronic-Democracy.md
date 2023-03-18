@@ -17,7 +17,7 @@ Each argument would have its own score, but once an argument is used to support 
 
 For example, the belief that Nazis were committing genocide during WWII would have its own score. However, it could also be used as evidence to strengthen the conclusion of war with Germany if combined with the belief that "we should violently oppose those committing genocide."
 
-
+# What We Do: Organize The power of Media
 
 Arguments can be found in various forms of media such as books, movies, poems, and songs. Sometimes, it takes an entire piece of media to discuss a particular topic thoroughly. Therefore, it would be helpful to brainstorm a list of the best media that supports or opposes different conclusions.
 

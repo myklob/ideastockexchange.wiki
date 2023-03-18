@@ -41,3 +41,9 @@ At our Policy Analysis Algorithm, we use this same approach to develop a set of 
 
 # Pragmatic Democracy 
 The notion that optimal policies are identified by a community of knowledgeable and logical individuals with the requisite education, intelligence, and resources to conduct thorough research. The aim is to pinpoint policies that are most efficient in terms of producing greater benefits while minimizing costs and risks, based on evidence and data. In other words, the community collaborates to identify policies that are pragmatic and viable, and that will generate the greatest favorable effects on society.
+
+#Finding Common Ground and Balancing Conflicting Principles
+
+We require a political party that can effectively manage and balance competing principles. This involves establishing processes that utilize objective criteria to determine when certain principles should be prioritized over others. Such an approach is more effective than the current tendency to alternate between extreme viewpoints that only consider the benefits of one side and the costs of the other.
+
+The aim of this GitHub repository is to develop an open-source web forum to support this movement.

@@ -77,3 +77,11 @@ Instead, we need to agree on a process for evaluating the merits of different ar
 Decision-making processes could include separation of powers, the scientific method, cost-benefit analysis, logic validation, bias removal, conflict resolution methods, voting reform, quality promotion, transparency, and deliberative democracy. Political parties should strive to compete with one another to promote better policies, demote bad policies, and find solutions that work for everyone, or at least set aside issues that cannot be resolved in ways that promote peace, encourage dialogue and understanding, and leave all participants happier at the end of the day.
 
 The goal of this GitHub is to build an open-source forum that enables and empowers effective decision-making processes.
+
+#Why?
+
+It would be impractical to run Wikipedia using a pure direct-democracy model. For instance, requiring everyone to take a stance on every wording change to every article would be unworkable. Instead, Wikipedia allows individuals to contribute to the collective knowledge in their own time and manner. Similarly, the public cannot be expected to learn about and vote on every issue, but individuals should be able to promote public understanding of the best path forward as they see fit, much like how Wikipedia functions.
+
+There simply isn't enough time and resources to thoroughly debate every issue all the time with everyone involved. To address this limitation, democracies have traditionally relied on representatives chosen by the public. However, the technology for crowdsourcing democracy was not available in the past.
+
+Representative democracy is not inherently problematic, but we need political parties that prioritize data and follow it to determine the best course of action.

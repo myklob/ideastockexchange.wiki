@@ -336,6 +336,41 @@ print(results)  # {'false cause': 'my socks'}
 
 4. Continual improvement: Like any machine learning system, the logical fallacy detection system would benefit from continual improvement over time. This could involve collecting new data, refining the algorithms, and incorporating feedback from users. As the system improves, it could become more accurate and effective at identifying logical fallacies, which could ultimately lead to better decision-making and more informed public discourse.
 
+
+# Evidence Verification Score (EVS)
+This score measures the degree to which a belief has been verified from various forms of evidence. The score can consider the independence and quality of scientific studies, historical trends, social experiments, anecdotal evidence, and other relevant factors.
+## Calculating the EVS
+To calculate this score, we assess the relative strength of each "evidence" proposed as reasons to strengthen or weaken a belief. The score considers the quantity and similarity of scenarios tested, the number of replications, and the degree of similarity. The score also considers the quality of the studies or evidence, including bias, methodology, and sample size.
+## Evidence Source Independence Weighting (ESIW)
+This weighting is a critical component of our evaluation process that helps us determine the reliability of different types of evidence. Our weighting algorithm assigns scores to each type of evidence based on their level of independence.
+To ensure transparency, we have implemented two separate pro-con arguments with up/down votes and other measures to promote and measure the quality of arguments. This helps us determine our confidence level in the appropriateness of the chosen category for each piece of evidence.
+The reliability rankings of different types of evidence, sorted from most to least reliable (based on our current scoring system), are as follows:
+Statistics and Data with links to sources
+Formal scientific studies and results from experiments or trials (Meta-analysis, Systematic review, Randomized controlled trial (double-blind, single-blind), Cohort study
+Case-control study, Cross-sectional study, Longitudinal study, Observational study, Correlational study, Experimental study, and Quasi-experimental study. Each should have links to the published results.)
+Proposed historical trends (with references to data from history)
+Expert testimony from relevant authorities, official documents, reports, and published claims (with evidence to support the causal relationships)
+Expert and social media claims
+Personal experience or anecdotal evidence
+Common sense or logical reasoning
+Analogies or metaphors
+Cultural or social norms
+Intuition or gut feeling (based on evolved or adaptive ethics and morals)
+News articles or media reports
+Survey data or public opinion polls
+Eye-witness testimony
+Visual evidence such as photographs or videos
+Historical artifacts or documents
+Rest assured, we'll show you our math and provide complete transparency throughout our evaluation process, so you can understand how each piece of evidence is weighted and the impact it has on our overall conclusion. 
+## Evidence Replication Quantity (ERQ)
+Used to account for the number of times a study or experiment has been replicated. 
+##Evidence Replication Percentage (ERP)
+To illustrate the use of ERQ and ERP, let's consider a hypothetical scenario in which a study has been conducted multiple times to examine the effects of a certain medication on a particular disease. The ERQ would take into account the number of times the study has been replicated, while the ERP would measure the percentage of replications that have produced similar results. By using these metrics, we can more accurately evaluate the reliability of the evidence and make informed decisions based on the strength of the supporting evidence and the reliability of the data.
+## Evidence-to-Conclusion Relevance Score (ECRS)
+Introducing the Evidence-to-Conclusion Relevance Score (ECRS) - a key metric for the open internet evaluation process. The ECRS is the score given to the relevance of the evidence presented as reasons to support or oppose different conclusions. This score is calculated based on the performance of pro/con sub-arguments that the evidence would necessarily prove the conclusion if, for example, the evidence were infinitely replicated by double-blind scientific methods.
+Don't worry; we won't leave you wondering how this score is calculated. We'll show you our math and provide complete transparency throughout our evaluation process.
+
+## Here is an example of the code:
 ```makefile
 # Define the evidence categories and their corresponding weights
 evidence_categories = {

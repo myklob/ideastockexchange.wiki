@@ -67,3 +67,13 @@ Rather than preaching political dogma, political parties should focus on support
 We need political parties to function as groups and organizations that compete with each other to promote better policies and demote bad policies. They should find solutions that work for everyone and set aside issues that will never be resolved in ways that promote peace, encourage dialogue and understanding, and leave everyone involved in the process satisfied.
 
 The aim of this GitHub is to build an open-source forum that facilitates this process-based politics.
+
+#Processes for Effective Decision-Making
+
+Political parties should focus on promoting decision-making processes and procedures instead of endorsing specific policies or dogmas. The Republican Party was intended to advance the process of representation, while the Democratic Party was meant to promote democracy, group participation, and crowdsourcing. However, these parties have become entrenched in dogma, with one advocating for big government and the other for small government, and one being pro-abortion and the other anti-abortion.
+
+Instead, we need to agree on a process for evaluating the merits of different arguments. We have largely reached consensus on what makes a valid argument and developed methods for promoting consensus-building in conflict resolution. Now, we must build a forum that can implement this process automatically.
+
+Decision-making processes could include separation of powers, the scientific method, cost-benefit analysis, logic validation, bias removal, conflict resolution methods, voting reform, quality promotion, transparency, and deliberative democracy. Political parties should strive to compete with one another to promote better policies, demote bad policies, and find solutions that work for everyone, or at least set aside issues that cannot be resolved in ways that promote peace, encourage dialogue and understanding, and leave all participants happier at the end of the day.
+
+The goal of this GitHub is to build an open-source forum that enables and empowers effective decision-making processes.

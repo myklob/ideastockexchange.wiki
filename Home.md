@@ -25,4 +25,4 @@ def rank_arguments(arguments):
     return sorted_arguments
 ```
 
-See the pages to the right for all the algorithms we have so far. 
+## See the pages to the right for all the algorithms we have so far. 

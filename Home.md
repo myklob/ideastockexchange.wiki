@@ -375,24 +375,25 @@ Introducing the Evidence-to-Conclusion Relevance Score (ECRS) - a key metric for
 Don't worry; we won't leave you wondering how this score is calculated. We'll show you our math and provide complete transparency throughout our evaluation process.
 
 ## Here is an example of the code:
-```makefile
-# Define the evidence categories and their corresponding weights
+```# Define the evidence categories and their corresponding weights
 evidence_categories = {
-    "statistics_and_data": 10,
-    "formal_scientific_studies": 9,
-    "proposed_historical_trends": 8,
-    "expert_testimony": 7,
-    "expert_and_social_media_claims": 6,
-    "personal_experience": 5,
-    "common_sense": 4,
-    "analogies_or_metaphors": 3,
-    "cultural_or_social_norms": 2,
-    "intuition_or_gut_feeling": 1,
-    "news_articles_or_media_reports": 0,
-    "survey_data_or_public_opinion_polls": -1,
-    "eye_witness_testimony": -2,
-    "visual_evidence": -3,
-    "historical_artifacts_or_documents": -4
+    "statistics_and_data": 0.9,
+    "formal_scientific_studies_randomized_controlled_trials": 0.85,
+    "formal_scientific_studies_meta_analysis": 0.8,
+    "formal_scientific_studies_observation_studies": 0.75,
+    "proposed_historical_trends": 0.7,
+    "expert_testimony": 0.65,
+    "expert_and_social_media_claims": 0.6,
+    "personal_experience": 0.55,
+    "common_sense": 0.5,
+    "analogies_or_metaphors": 0.45,
+    "cultural_or_social_norms": 0.4,
+    "intuition_or_gut_feeling": 0.35,
+    "news_articles_or_media_reports": 0.3,
+    "survey_data_or_public_opinion_polls": 0.25,
+    "eye_witness_testimony": 0.2,
+    "visual_evidence": 0.15,
+    "historical_artifacts_or_documents": 0.1
 }
 
 # Define the evidence replication percentages for each piece of evidence
@@ -409,25 +410,33 @@ evidence_replication_quantities = {
     "study_3": 3
 }
 
-# Define the ECRS for each piece of evidence
+# Define the Evidence-to-Conclusion Relevance Score (ECRS) for each piece of evidence
 evidence_ecrs = {
     "study_1": 0.8,
     "study_2": 0.9,
     "study_3": 0.7
 }
 
-# Calculate the EVS for each piece of evidence
+# Calculate the Category Weighting (ESIW) for each piece of evidence
+evidence_esiw = {}
+for evidence in evidence_categories:
+    esiw = evidence_categories[evidence]
+    evidence_esiw[evidence] = esiw
+
+# Calculate the Evidence Verification Score (EVS) for each piece of evidence
 evidence_evs = {}
 for evidence in evidence_categories:
     evs = (
-        evidence_categories[evidence] *
+        evidence_esiw[evidence] *
         evidence_ecrs[evidence] *
-        evidence_replication_percentages[evidence] *
-        evidence_replication_quantities[evidence]
+        evidence_replication_quantities[evidence] *
+        evidence_replication_percentages[evidence] / 100
     )
     evidence_evs[evidence] = evs
 
-# Calculate the overall EVS for the belief
+# Calculate the overall Evidence Verification Score (EVS) for the belief
 belief_evs = sum(evidence_evs.values())
+
 print("Overall Evidence Verification Score (EVS):", belief_evs)
+
 ```

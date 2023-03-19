@@ -440,3 +440,37 @@ belief_evs = sum(evidence_evs.values())
 print("Overall Evidence Verification Score (EVS):", belief_evs)
 
 ```
+Here is the type of code that could provide scores for each type of evidence: 
+
+```Python
+# Sample data
+arguments = [
+    {
+        "id": 1,
+        "text": "Statistics and data are the most important type of evidence",
+        "pro": True,
+        "scores": [8, 7, 9, 6, 8]
+    },
+    {
+        "id": 2,
+        "text": "There are other types of evidence that are equally important",
+        "pro": False,
+        "scores": [5, 6, 7, 4, 7]
+    },
+    # Add more arguments here...
+]
+
+# Calculate the sum of scores for the pro arguments that agree that statistics and data are important
+pro_sum = sum(arg["scores"][-1] for arg in arguments if arg["pro"] and arg["scores"][-1] >= 7)
+
+# Calculate the sum of scores for the con arguments that disagree that statistics and data are important
+con_sum = sum(arg["scores"][-1] for arg in arguments if not arg["pro"] and arg["scores"][-1] < 7)
+
+# Calculate the statistics_and_data value as the ratio of the pro sum to the con sum
+if con_sum != 0:
+    statistics_and_data = pro_sum / con_sum
+else:
+    statistics_and_data = 1.0  # If there are no con arguments, assume a perfect score
+
+print("The statistics_and_data value is:", statistics_and_data)
+```

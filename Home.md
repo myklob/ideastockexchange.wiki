@@ -26,28 +26,9 @@ def rank_arguments(arguments):
 ```
 
 
-### Equivalency Score Calculation
-This algorithm combines the SSM score and user-generated scores to calculate an overall Equivalency score.
-```python
-def equivalency_score(statement1, statement2, user_scores):
-    """
-    Calculates the Equivalency score between two statements
-    """
-    # Calculate the SSM score between the two statements
-    ssm = ssm_score(statement1, statement2)
-    
-    # Calculate the user-generated score (if any)
-    if user_scores:
-        user_score = sum(user_scores) / len(user_scores)
-    else:
-        user_score = 0
-    
-    # Calculate the overall Equivalency score, weighting each score by the Validity Comparison Argument (VCA) multiplier
-    vca_multiplier = 0.8 # example value, can be adjusted based on performance of VCA argument
-    equivalency_score = (ssm * (1 - vca_multiplier)) + (user_score * vca_multiplier)
-    
-    return equivalency_score
-```
+
+
+
 
 # Evidence to Conclusion Linkage Score
 

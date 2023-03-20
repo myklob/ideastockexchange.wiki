@@ -204,3 +204,72 @@ con_sum = sum([1/ratio for ratio in aspect_ratios if ratio < 1])
 BSS_weight = pro_sum / (pro_sum + con_sum)
 ESS_weight = 1 - BSS_weight
 ```
+
+Here's code that replaces the random data with equations based on the relative performance of the pro/con arguments:
+```makefile
+# Calculate the BSS weight based on the relative performance of the pro/con arguments for relevance, coherence, and completeness
+relevance_pro = 50 # number of relevant pro arguments
+relevance_con = 30 # number of relevant con arguments
+relevance_total = relevance_pro + relevance_con
+relevance_proportion = relevance_pro / relevance_total
+relevance_con_proportion = relevance_con / relevance_total
+bss_relevance_weight = relevance_proportion / relevance_con_proportion
+
+coherence_pro = 40 # number of coherent pro arguments
+coherence_con = 20 # number of coherent con arguments
+coherence_total = coherence_pro + coherence_con
+coherence_proportion = coherence_pro / coherence_total
+coherence_con_proportion = coherence_con / coherence_total
+bss_coherence_weight = coherence_proportion / coherence_con_proportion
+
+completeness_pro = 25 # number of complete pro arguments
+completeness_con = 10 # number of complete con arguments
+completeness_total = completeness_pro + completeness_con
+completeness_proportion = completeness_pro / completeness_total
+completeness_con_proportion = completeness_con / completeness_total
+bss_completeness_weight = completeness_proportion / completeness_con_proportion
+
+# Calculate the ESS weight based on the relative performance of the pro/con arguments for truth, logic, clarity, and persuasiveness
+truth_pro = 60 # number of true pro arguments
+truth_con = 20 # number of true con arguments
+truth_total = truth_pro + truth_con
+truth_proportion = truth_pro / truth_total
+truth_con_proportion = truth_con / truth_total
+ess_truth_weight = truth_proportion / truth_con_proportion
+
+logic_pro = 45 # number of logical pro arguments
+logic_con = 15 # number of logical con arguments
+logic_total = logic_pro + logic_con
+logic_proportion = logic_pro / logic_total
+logic_con_proportion = logic_con / logic_total
+ess_logic_weight = logic_proportion / logic_con_proportion
+
+clarity_pro = 30 # number of clear pro arguments
+clarity_con = 10 # number of clear con arguments
+clarity_total = clarity_pro + clarity_con
+clarity_proportion = clarity_pro / clarity_total
+clarity_con_proportion = clarity_con / clarity_total
+ess_clarity_weight = clarity_proportion / clarity_con_proportion
+
+persuasiveness_pro = 35 # number of persuasive pro arguments
+persuasiveness_con = 15 # number of persuasive con arguments
+persuasiveness_total = persuasiveness_pro + persuasiveness_con
+persuasiveness_proportion = persuasiveness_pro / persuasiveness_total
+persuasiveness_con_proportion = persuasiveness_con / persuasiveness_total
+ess_persuasiveness_weight = persuasiveness_proportion / persuasiveness_con_proportion
+
+# Calculate the Argument Quantity Stability Score
+pro_arg_num = 70 # number of pro arguments
+con_arg_num = 30 # number of con arguments
+arg_total = pro_arg_num + con_arg_num
+proportion = pro_arg_num / arg_total
+con_proportion = con_arg_num / arg_total
+bss = (proportion - con_proportion) * bss_relevance_weight * bss_coherence_weight * bss_completeness_weight
+
+# Calculate the Evidence Stability Score
+pro_truth = 0.8 # proportion of true pro arguments
+con_truth = 0.3 # proportion of true con arguments
+truth_total = pro_truth + con_truth
+pro_truth_proportion = pro_truth / truth_total
+con_truth
+```

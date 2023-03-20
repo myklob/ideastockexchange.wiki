@@ -52,7 +52,7 @@ The Confidence Stability Score measures the argument's stability and the level o
 # Code
 Here is some Python code that calculates the confidence stability: 
 
-```python
+```makefile
 # Collect data on the pro and con sub-arguments for a given debate
 
 # Calculate the number of pro and con sub-arguments
@@ -101,4 +101,167 @@ con_score_score = con_score_std * con_score_weight
 argument_quantity_stability_score = ((pro_num_reasons_score + con_num_reasons_score) * bss_weight +
                                       (pro_score_score + con_score_score) * ess_weight)
 ```
+This code calculates the BSS and ESS weights based on the relative performance of pro and con sub-arguments in terms of reasons submitted and evaluations received, respectively. Then, it calculates the Argument Quantity Stability Score based on the weights and the number of reasons and standard deviation of scores for each pro and con sub-argument.
+
+This code calculates the BSS and ESS weights based on the relative performance of pro and con sub-arguments in terms of reasons submitted and evaluations received, respectively. Then, it calculates the Argument Quantity Stability Score based on the weights and the number of reasons and standard deviation of scores for each pro and con sub-argument.
+
+```python
+
+# calculate number of reasons for each pro argument
+num_pro_reasons = sum([len(arg['pro_reasons']) for arg in debate['arguments']])
+
+# calculate number of reasons for each con argument
+num_con_reasons = sum([len(arg['con_reasons']) for arg in debate['arguments']])
+
+# calculate number of attempted duplicate pro reasons
+num_attempted_duplicate_pro_reasons = sum([arg['num_attempted_duplicate_pro_reasons'] for arg in debate['arguments']])
+
+# calculate number of attempted duplicate con reasons
+num_attempted_duplicate_con_reasons = sum([arg['num_attempted_duplicate_con_reasons'] for arg in debate['arguments']])
+
+# calculate total number of up-votes
+num_upvotes = sum([arg['upvotes'] for arg in debate['arguments']])
+
+# calculate total number of down-votes
+num_downvotes = sum([arg['downvotes'] for arg in debate['arguments']])
+
+# calculate number of weekly visitors
+num_weekly_visitors = debate['num_weekly_visitors']
+
+# calculate google page rank
+google_page_rank = debate['google_page_rank']
+
+# calculate amount of time users spent reading and referencing the debate
+time_spent = debate['time_spent']
+
+# calculate weight for BSS based on relative performance of pro and con arguments
+pro_perform = num_pro_reasons + num_upvotes + debate['persuasiveness_score']
+con_perform = num_con_reasons + num_downvotes
+bss_weight = pro_perform / (pro_perform + con_perform)
+
+# calculate weight for ESS based on relative performance of pro and con arguments
+pro_perform = num_pro_reasons + num_upvotes + debate['persuasiveness_score']
+con_perform = num_con_reasons + num_downvotes
+ess_weight = con_perform / (pro_perform + con_perform)
+
+# calculate argument quantity stability score
+arg_quantity_scores = []
+for arg in debate['arguments']:
+    num_pro_reasons = len(arg['pro_reasons'])
+    num_con_reasons = len(arg['con_reasons'])
+    num_attempted_duplicate_pro_reasons = arg['num_attempted_duplicate_pro_reasons']
+    num_attempted_duplicate_con_reasons = arg['num_attempted_duplicate_con_reasons']
+    upvotes = arg['upvotes']
+    downvotes = arg['downvotes']
+    evaluations = arg['evaluations']
+    time_spent = arg['time_spent']
+    num_reasons = num_pro_reasons + num_con_reasons
+    total_votes = upvotes + downvotes
+    score = (
+        bss_weight * ((num_pro_reasons - num_attempted_duplicate_pro_reasons) + upvotes) / (num_pro_reasons + 1) +
+        ess_weight * ((num_con_reasons - num_attempted_duplicate_con_reasons) + downvotes) / (num_con_reasons + 1) +
+        evaluations / num_reasons +
+        time_spent / num_reasons +
+        total_votes / num_weekly_visitors +
+        google_page_rank
+    )
+    arg_quantity_scores.append(score)
+
+# calculate evidence stability score
+evidence_scores = []
+for arg in debate['arguments']:
+    num_pro_evidences = sum([len(evid['pro_evidences']) for evid in arg['pro_reasons']])
+    num_con_evidences = sum([len(evid['con_evidences']) for evid in arg['con_reasons']])
+    num
+```
+
+Here is some code that could be used to collect the data needed for the algorithm:
+
+```python
+import requests
+from bs4 import BeautifulSoup
+import time
+
+# Define the URLs of the debate and its pro and con arguments
+debate_url = 'https://www.exampledebate.com'
+pro_arguments_url = 'https://www.exampledebate.com/pro_arguments'
+con_arguments_url = 'https://www.exampledebate.com/con_arguments'
+
+# Define a function to scrape the data for each argument
+def scrape_argument_data(argument_url):
+    # Make a GET request to the argument page
+    response = requests.get(argument_url)
+    soup = BeautifulSoup(response.content, 'html.parser')
+    
+    # Get the number of reasons for the argument
+    num_reasons = len(soup.find_all('div', class_='reason'))
+    
+    # Get the number of users who attempted to submit duplicate arguments
+    num_duplicates = len(soup.find_all('div', class_='duplicate'))
+    
+    # Get the number and ratio of up/down votes for the argument
+    upvotes = int(soup.find('span', class_='upvote-count').text)
+    downvotes = int(soup.find('span', class_='downvote-count').text)
+    ratio = upvotes / (upvotes + downvotes)
+    
+    # Get the number of positive and negative responses to different aspects of the argument
+    num_responses = len(soup.find_all('div', class_='response'))
+    true_count = 0
+    logical_count = 0
+    clear_count = 0
+    relevant_count = 0
+    coherent_count = 0
+    consistent_count = 0
+    complete_count = 0
+    persuasive_count = 0
+    for response in soup.find_all('div', class_='response'):
+        response_text = response.find('span', class_='response-text').text.lower()
+        if 'true' in response_text:
+            true_count += 1
+        if 'logically sound' in response_text:
+            logical_count += 1
+        if 'clear and concise' in response_text:
+            clear_count += 1
+        if 'relevant to the topic' in response_text:
+            relevant_count += 1
+        if 'coherent' in response_text:
+            coherent_count += 1
+        if 'consistent' in response_text:
+            consistent_count += 1
+        if 'complete' in response_text:
+            complete_count += 1
+        if 'persuasive' in response_text:
+            persuasive_count += 1
+    
+    # Get the amount of time users spent reading and referencing the argument
+    read_time = int(soup.find('span', class_='read-time').text)
+    
+    # Return a dictionary with the scraped data
+    return {
+        'num_reasons': num_reasons,
+        'num_duplicates': num_duplicates,
+        'upvotes': upvotes,
+        'downvotes': downvotes,
+        'ratio': ratio,
+        'num_responses': num_responses,
+        'true_count': true_count,
+        'logical_count': logical_count,
+        'clear_count': clear_count,
+        'relevant_count': relevant_count,
+        'coherent_count': coherent_count,
+        'consistent_count': consistent_count,
+        'complete_count': complete_count,
+        'persuasive_count': persuasive_count,
+        'read_time': read_time
+    }
+
+# Scrape the data for the pro arguments
+pro_argument_data = []
+response = requests.get(pro_arguments_url)
+soup = BeautifulSoup(response.content, 'html.parser')
+for pro_argument in soup.find_all('a', class_='pro-argument'):
+    pro_argument_url = debate_url + pro_argument['href']
+    pro_argument_data.append(scrape
+```
+
 

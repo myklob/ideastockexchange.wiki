@@ -182,6 +182,7 @@ ass = sum(weighted_scores) * (1 - num_duplicate_reasons / (num_pro_reasons + num
 ess = (pro_aqss + con_aqss) / 2
 ```
 
+Here's an example of how to calculate the BSS and ESS weight based on the relative performance of the pro/con sub-arguments:
 
 ```makefile
 # Calculate the BSS and ESS weight based on relative performance

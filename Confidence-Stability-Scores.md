@@ -52,230 +52,53 @@ The Confidence Stability Score measures the argument's stability and the level o
 # Code
 Here is some Python code that calculates the confidence stability: 
 
-Note that this code assumes that you have already collected the necessary data on each sub-argument and stored it in a data structure such as a dictionary or a list of dictionaries. The code uses the calculate_AQSS function to calculate the Argument Quantity Stability Score for each sub-argument, and then uses the BSS and ESS values and the relative weights to calculate the Confidence Stability Score for each sub-argument. The final output is a list of CSS scores for each pro and con sub-argument.
+```python
+# Collect data on the pro and con sub-arguments for a given debate
 
-Here's the updated code that calculates all three stability scores:
+# Calculate the number of pro and con sub-arguments
+num_pro = len(pro_sub_args)
+num_con = len(con_sub_args)
 
-```Python
-import numpy as np
+# Calculate the total number of pro and con reasons
+num_pro_reasons = sum([len(sub_arg["reasons"]) for sub_arg in pro_sub_args])
+num_con_reasons = sum([len(sub_arg["reasons"]) for sub_arg in con_sub_args])
 
-# Collect data on the pro and con sub-arguments
-pro_subarguments = ["pro_subargument1", "pro_subargument2", "pro_subargument3"]
-con_subarguments = ["con_subargument1", "con_subargument2", "con_subargument3"]
+# Calculate the total number of evaluations (up and down votes) for pro and con sub-arguments
+num_pro_evaluations = sum([sub_arg["up_votes"] + sub_arg["down_votes"] for sub_arg in pro_sub_args])
+num_con_evaluations = sum([sub_arg["up_votes"] + sub_arg["down_votes"] for sub_arg in con_sub_args])
 
-# Define the BSS and ESS weights
-BSS_weight = 0.7
-ESS_weight = 0.3
+# Calculate the average score (up_votes / total_evaluations) for each pro and con sub-argument
+pro_scores = [sub_arg["up_votes"] / (sub_arg["up_votes"] + sub_arg["down_votes"]) for sub_arg in pro_sub_args]
+con_scores = [sub_arg["up_votes"] / (sub_arg["up_votes"] + sub_arg["down_votes"]) for sub_arg in con_sub_args]
 
-# Calculate the Argument Quantity Stability Score for each sub-argument
-def calculate_AQSS(argument):
-    # Collect data on the sub-argument
-    num_reasons = argument["num_reasons"]
-    num_duplicates = argument["num_duplicates"]
-    question_scores = argument["question_scores"]
-    up_votes = argument["up_votes"]
-    down_votes = argument["down_votes"]
-    visitors = argument["visitors"]
-    page_rank = argument["page_rank"]
-    time_spent = argument["time_spent"]
-    
-    # Calculate the Argument Quantity Stability Score
-    AQSS_weights = [num_reasons, num_duplicates, question_scores, up_votes, down_votes, visitors, page_rank, time_spent]
-    AQSS_weights = [weight / sum(AQSS_weights) for weight in AQSS_weights]
-    AQSS_values = [num_reasons, num_duplicates, np.mean(list(question_scores.values())), up_votes, down_votes, visitors, page_rank, time_spent]
-    AQSS = np.dot(AQSS_weights, AQSS_values)
-    
-    return AQSS
+# Calculate the standard deviation of the scores for each pro and con sub-argument
+pro_score_std = statistics.stdev(pro_scores)
+con_score_std = statistics.stdev(con_scores)
 
-# Calculate the Confidence Stability Score for each sub-argument
-def calculate_CSS(argument):
-    # Calculate the Argument Quantity Stability Score
-    AQSS = calculate_AQSS(argument)
-    
-    # Collect data on the argument's BSS and ESS
-    BSS = argument["BSS"]
-    ESS = argument["ESS"]
-    
-    # Calculate the Confidence Stability Score
-    CSS = BSS_weight * BSS + ESS_weight * ESS + AQSS
-    
-    return CSS
+# Calculate the BSS weight based on the relative performance of pro and con sub-arguments in terms of reasons submitted
+if num_pro_reasons > num_con_reasons:
+    bss_weight = num_con_reasons / num_pro_reasons
+else:
+    bss_weight = num_pro_reasons / num_con_reasons
 
-# Calculate the Confidence Stability Score for each pro sub-argument
-pro_CSS_scores = []
-for pro_argument in pro_subarguments:
-    CSS = calculate_CSS(pro_argument)
-    pro_CSS_scores.append(CSS)
-
-# Calculate the Confidence Stability Score for each con sub-argument
-con_CSS_scores = []
-for con_argument in con_subarguments:
-    CSS = calculate_CSS(con_argument)
-    con_CSS_scores.append(CSS)
-
-# Print the Confidence Stability Scores for each sub-argument
-print("Pro Sub-Argument CSS Scores: ", pro_CSS_scores)
-print("Con Sub-Argument CSS Scores: ", con_CSS_scores)
-
-```
-
-
-```Python
-import numpy as np
-
-# collect data on the pro and con sub-arguments for a given debate
-
-# number of reasons for each pro/con sub-argument
-num_pro_reasons = 10
-num_con_reasons = 8
-
-# number of reasons attempted to be submitted by users who realize that those arguments, 
-# or arguments saying essentially the same thing, have already been submitted and thoroughly evaluated
-num_duplicate_reasons = 2
-
-# positive and negative responses to questions about the different aspects of each argument
-true_score = 0.8
-logic_score = 0.7
-clarity_score = 0.9
-relevance_score = 0.6
-coherence_score = 0.8
-consistency_score = 0.7
-completeness_score = 0.6
-persuasiveness_score = 0.9
-tone_score = 0.8
-
-# number and ratio of up/down votes
-num_upvotes = 100
-num_downvotes = 20
-ratio_up_down_votes = num_upvotes / (num_upvotes + num_downvotes)
-
-# number of weekly visitors
-num_weekly_visitors = 5000
-
-# google page rank on different searches
-google_page_rank = 3.2
-
-# amount of time users spent reading and referencing the debate
-time_spent = 60
-
-# to calculate the Argument Quantity Stability Score (AQSS)
-
-# collect all the data on the pro and con sub-arguments
-all_pro_reasons = [np.random.randint(1, 11) for _ in range(10)]
-all_con_reasons = [np.random.randint(1, 11) for _ in range(8)]
-
-# calculate the standard deviation of the pro and con sub-arguments
-pro_stdev = np.std(all_pro_reasons)
-con_stdev = np.std(all_con_reasons)
-
-# calculate the AQSS for the pro and con arguments
-pro_aqss = 1 - (pro_stdev / num_pro_reasons)
-con_aqss = 1 - (con_stdev / num_con_reasons)
-
-# calculate the Argument Stability Score (ASS) and Evidence Stability Score (ESS)
-
-# combine all the scores
-all_scores = [true_score, logic_score, clarity_score, relevance_score, coherence_score, 
-              consistency_score, completeness_score, persuasiveness_score, tone_score, 
-              ratio_up_down_votes, num_weekly_visitors, google_page_rank, time_spent]
-
-# apply weights to each score
-score_weights = [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
-weighted_scores = [score * weight for score, weight in zip(all_scores, score_weights)]
-
-# calculate the ASS and ESS
-ass = sum(weighted_scores) * (1 - num_duplicate_reasons / (num_pro_reasons + num_con_reasons))
-ess = (pro_aqss + con_aqss) / 2
-```
-
-Here's an example of how to calculate the BSS and ESS weight based on the relative performance of the pro/con sub-arguments:
-
-```makefile
-# Calculate the BSS and ESS weight based on relative performance
-pro_sub_argument_scores = [0.8, 0.7, 0.9, 0.6, 0.5] # example pro sub-argument scores
-con_sub_argument_scores = [0.6, 0.5, 0.7, 0.4, 0.3] # example con sub-argument scores
-
-# Calculate the average score for each pro and con sub-argument
-avg_pro_score = sum(pro_sub_argument_scores) / len(pro_sub_argument_scores)
-avg_con_score = sum(con_sub_argument_scores) / len(con_sub_argument_scores)
-
-# Calculate the ratio of pro sub-argument score to con sub-argument score for each aspect of the debate
-aspect_ratios = [pro_sub_argument_scores[i] / con_sub_argument_scores[i] for i in range(len(pro_sub_argument_scores))]
-
-# Calculate the sum of ratios for pro and con sub-arguments
-pro_sum = sum([ratio for ratio in aspect_ratios if ratio > 1])
-con_sum = sum([1/ratio for ratio in aspect_ratios if ratio < 1])
-
-# Calculate the BSS and ESS weight
-BSS_weight = pro_sum / (pro_sum + con_sum)
-ESS_weight = 1 - BSS_weight
-```
-
-Here's code that replaces the random data with equations based on the relative performance of the pro/con arguments:
-```makefile
-# Calculate the BSS weight based on the relative performance of the pro/con arguments for relevance, coherence, and completeness
-relevance_pro = 50 # number of relevant pro arguments
-relevance_con = 30 # number of relevant con arguments
-relevance_total = relevance_pro + relevance_con
-relevance_proportion = relevance_pro / relevance_total
-relevance_con_proportion = relevance_con / relevance_total
-bss_relevance_weight = relevance_proportion / relevance_con_proportion
-
-coherence_pro = 40 # number of coherent pro arguments
-coherence_con = 20 # number of coherent con arguments
-coherence_total = coherence_pro + coherence_con
-coherence_proportion = coherence_pro / coherence_total
-coherence_con_proportion = coherence_con / coherence_total
-bss_coherence_weight = coherence_proportion / coherence_con_proportion
-
-completeness_pro = 25 # number of complete pro arguments
-completeness_con = 10 # number of complete con arguments
-completeness_total = completeness_pro + completeness_con
-completeness_proportion = completeness_pro / completeness_total
-completeness_con_proportion = completeness_con / completeness_total
-bss_completeness_weight = completeness_proportion / completeness_con_proportion
-
-# Calculate the ESS weight based on the relative performance of the pro/con arguments for truth, logic, clarity, and persuasiveness
-truth_pro = 60 # number of true pro arguments
-truth_con = 20 # number of true con arguments
-truth_total = truth_pro + truth_con
-truth_proportion = truth_pro / truth_total
-truth_con_proportion = truth_con / truth_total
-ess_truth_weight = truth_proportion / truth_con_proportion
-
-logic_pro = 45 # number of logical pro arguments
-logic_con = 15 # number of logical con arguments
-logic_total = logic_pro + logic_con
-logic_proportion = logic_pro / logic_total
-logic_con_proportion = logic_con / logic_total
-ess_logic_weight = logic_proportion / logic_con_proportion
-
-clarity_pro = 30 # number of clear pro arguments
-clarity_con = 10 # number of clear con arguments
-clarity_total = clarity_pro + clarity_con
-clarity_proportion = clarity_pro / clarity_total
-clarity_con_proportion = clarity_con / clarity_total
-ess_clarity_weight = clarity_proportion / clarity_con_proportion
-
-persuasiveness_pro = 35 # number of persuasive pro arguments
-persuasiveness_con = 15 # number of persuasive con arguments
-persuasiveness_total = persuasiveness_pro + persuasiveness_con
-persuasiveness_proportion = persuasiveness_pro / persuasiveness_total
-persuasiveness_con_proportion = persuasiveness_con / persuasiveness_total
-ess_persuasiveness_weight = persuasiveness_proportion / persuasiveness_con_proportion
+# Calculate the ESS weight based on the relative performance of pro and con sub-arguments in terms of evaluations received
+if num_pro_evaluations > num_con_evaluations:
+    ess_weight = con_score_std / pro_score_std
+else:
+    ess_weight = pro_score_std / con_score_std
 
 # Calculate the Argument Quantity Stability Score
-pro_arg_num = 70 # number of pro arguments
-con_arg_num = 30 # number of con arguments
-arg_total = pro_arg_num + con_arg_num
-proportion = pro_arg_num / arg_total
-con_proportion = con_arg_num / arg_total
-bss = (proportion - con_proportion) * bss_relevance_weight * bss_coherence_weight * bss_completeness_weight
+pro_num_reasons_weight = 0.3
+con_num_reasons_weight = 0.3
+pro_score_weight = 0.2
+con_score_weight = 0.2
 
-# Calculate the Evidence Stability Score
-pro_truth = 0.8 # proportion of true pro arguments
-con_truth = 0.3 # proportion of true con arguments
-truth_total = pro_truth + con_truth
-pro_truth_proportion = pro_truth / truth_total
-con_truth
+pro_num_reasons_score = num_pro_reasons * pro_num_reasons_weight
+con_num_reasons_score = num_con_reasons * con_num_reasons_weight
+pro_score_score = pro_score_std * pro_score_weight
+con_score_score = con_score_std * con_score_weight
+
+argument_quantity_stability_score = ((pro_num_reasons_score + con_num_reasons_score) * bss_weight +
+                                      (pro_score_score + con_score_score) * ess_weight)
 ```
+

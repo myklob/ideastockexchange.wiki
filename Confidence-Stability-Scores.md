@@ -48,3 +48,69 @@ Compare the weighted Confidence Stability Score to other arguments in the system
 # Determine the percentile ranking.
 
 The Confidence Stability Score measures the argument's stability and the level of confidence users have in engaging with the view over time. The relative weighting ensures that the score is not solely based on the quantity of pro/con sub-arguments but also considers the quality and development of those sub-arguments and the stability of those sub-arguments as measured by the BSS and ESS.
+
+#Code
+```Python
+import numpy as np
+
+# Collect data on the pro and con sub-arguments
+pro_subarguments = ["pro_subargument1", "pro_subargument2", "pro_subargument3"]
+con_subarguments = ["con_subargument1", "con_subargument2", "con_subargument3"]
+
+# Define the BSS and ESS weights
+BSS_weight = 0.7
+ESS_weight = 0.3
+
+# Calculate the Argument Quantity Stability Score for each sub-argument
+def calculate_AQSS(argument):
+    # Collect data on the sub-argument
+    num_reasons = argument["num_reasons"]
+    num_duplicates = argument["num_duplicates"]
+    question_scores = argument["question_scores"]
+    up_votes = argument["up_votes"]
+    down_votes = argument["down_votes"]
+    visitors = argument["visitors"]
+    page_rank = argument["page_rank"]
+    time_spent = argument["time_spent"]
+    
+    # Calculate the Argument Quantity Stability Score
+    AQSS_weights = [num_reasons, num_duplicates, question_scores, up_votes, down_votes, visitors, page_rank, time_spent]
+    AQSS_weights = [weight / sum(AQSS_weights) for weight in AQSS_weights]
+    AQSS_values = [num_reasons, num_duplicates, np.mean(list(question_scores.values())), up_votes, down_votes, visitors, page_rank, time_spent]
+    AQSS = np.dot(AQSS_weights, AQSS_values)
+    
+    return AQSS
+
+# Calculate the Confidence Stability Score for each sub-argument
+def calculate_CSS(argument):
+    # Calculate the Argument Quantity Stability Score
+    AQSS = calculate_AQSS(argument)
+    
+    # Collect data on the argument's BSS and ESS
+    BSS = argument["BSS"]
+    ESS = argument["ESS"]
+    
+    # Calculate the Confidence Stability Score
+    CSS = BSS_weight * BSS + ESS_weight * ESS + AQSS
+    
+    return CSS
+
+# Calculate the Confidence Stability Score for each pro sub-argument
+pro_CSS_scores = []
+for pro_argument in pro_subarguments:
+    CSS = calculate_CSS(pro_argument)
+    pro_CSS_scores.append(CSS)
+
+# Calculate the Confidence Stability Score for each con sub-argument
+con_CSS_scores = []
+for con_argument in con_subarguments:
+    CSS = calculate_CSS(con_argument)
+    con_CSS_scores.append(CSS)
+
+# Print the Confidence Stability Scores for each sub-argument
+print("Pro Sub-Argument CSS Scores: ", pro_CSS_scores)
+print("Con Sub-Argument CSS Scores: ", con_CSS_scores)
+
+```
+
+

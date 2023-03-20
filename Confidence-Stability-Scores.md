@@ -114,3 +114,71 @@ print("Con Sub-Argument CSS Scores: ", con_CSS_scores)
 ```
 
 
+```Python
+import numpy as np
+
+# collect data on the pro and con sub-arguments for a given debate
+
+# number of reasons for each pro/con sub-argument
+num_pro_reasons = 10
+num_con_reasons = 8
+
+# number of reasons attempted to be submitted by users who realize that those arguments, 
+# or arguments saying essentially the same thing, have already been submitted and thoroughly evaluated
+num_duplicate_reasons = 2
+
+# positive and negative responses to questions about the different aspects of each argument
+true_score = 0.8
+logic_score = 0.7
+clarity_score = 0.9
+relevance_score = 0.6
+coherence_score = 0.8
+consistency_score = 0.7
+completeness_score = 0.6
+persuasiveness_score = 0.9
+tone_score = 0.8
+
+# number and ratio of up/down votes
+num_upvotes = 100
+num_downvotes = 20
+ratio_up_down_votes = num_upvotes / (num_upvotes + num_downvotes)
+
+# number of weekly visitors
+num_weekly_visitors = 5000
+
+# google page rank on different searches
+google_page_rank = 3.2
+
+# amount of time users spent reading and referencing the debate
+time_spent = 60
+
+# to calculate the Argument Quantity Stability Score (AQSS)
+
+# collect all the data on the pro and con sub-arguments
+all_pro_reasons = [np.random.randint(1, 11) for _ in range(10)]
+all_con_reasons = [np.random.randint(1, 11) for _ in range(8)]
+
+# calculate the standard deviation of the pro and con sub-arguments
+pro_stdev = np.std(all_pro_reasons)
+con_stdev = np.std(all_con_reasons)
+
+# calculate the AQSS for the pro and con arguments
+pro_aqss = 1 - (pro_stdev / num_pro_reasons)
+con_aqss = 1 - (con_stdev / num_con_reasons)
+
+# calculate the Argument Stability Score (ASS) and Evidence Stability Score (ESS)
+
+# combine all the scores
+all_scores = [true_score, logic_score, clarity_score, relevance_score, coherence_score, 
+              consistency_score, completeness_score, persuasiveness_score, tone_score, 
+              ratio_up_down_votes, num_weekly_visitors, google_page_rank, time_spent]
+
+# apply weights to each score
+score_weights = [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05]
+weighted_scores = [score * weight for score, weight in zip(all_scores, score_weights)]
+
+# calculate the ASS and ESS
+ass = sum(weighted_scores) * (1 - num_duplicate_reasons / (num_pro_reasons + num_con_reasons))
+ess = (pro_aqss + con_aqss) / 2
+```
+

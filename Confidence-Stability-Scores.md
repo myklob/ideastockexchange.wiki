@@ -182,3 +182,24 @@ ass = sum(weighted_scores) * (1 - num_duplicate_reasons / (num_pro_reasons + num
 ess = (pro_aqss + con_aqss) / 2
 ```
 
+
+```makefile
+# Calculate the BSS and ESS weight based on relative performance
+pro_sub_argument_scores = [0.8, 0.7, 0.9, 0.6, 0.5] # example pro sub-argument scores
+con_sub_argument_scores = [0.6, 0.5, 0.7, 0.4, 0.3] # example con sub-argument scores
+
+# Calculate the average score for each pro and con sub-argument
+avg_pro_score = sum(pro_sub_argument_scores) / len(pro_sub_argument_scores)
+avg_con_score = sum(con_sub_argument_scores) / len(con_sub_argument_scores)
+
+# Calculate the ratio of pro sub-argument score to con sub-argument score for each aspect of the debate
+aspect_ratios = [pro_sub_argument_scores[i] / con_sub_argument_scores[i] for i in range(len(pro_sub_argument_scores))]
+
+# Calculate the sum of ratios for pro and con sub-arguments
+pro_sum = sum([ratio for ratio in aspect_ratios if ratio > 1])
+con_sum = sum([1/ratio for ratio in aspect_ratios if ratio < 1])
+
+# Calculate the BSS and ESS weight
+BSS_weight = pro_sum / (pro_sum + con_sum)
+ESS_weight = 1 - BSS_weight
+```

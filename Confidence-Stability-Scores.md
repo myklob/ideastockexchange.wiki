@@ -49,7 +49,13 @@ Compare the weighted Confidence Stability Score to other arguments in the system
 
 The Confidence Stability Score measures the argument's stability and the level of confidence users have in engaging with the view over time. The relative weighting ensures that the score is not solely based on the quantity of pro/con sub-arguments but also considers the quality and development of those sub-arguments and the stability of those sub-arguments as measured by the BSS and ESS.
 
-#Code
+# Code
+Here is some Python code that calculates the confidence stability: 
+
+Note that this code assumes that you have already collected the necessary data on each sub-argument and stored it in a data structure such as a dictionary or a list of dictionaries. The code uses the calculate_AQSS function to calculate the Argument Quantity Stability Score for each sub-argument, and then uses the BSS and ESS values and the relative weights to calculate the Confidence Stability Score for each sub-argument. The final output is a list of CSS scores for each pro and con sub-argument.
+
+Here's the updated code that calculates all three stability scores:
+
 ```Python
 import numpy as np
 

@@ -46,7 +46,7 @@ We can combine natural language processing (NLP), sentiment analysis, and topic 
 
 By implementing these techniques, an automated conflict resolution system can promote democratic values and effective policy selection by focusing on issues rather than personal drama.
 
-# Code to Separate People From the Problem
+## Code to Separate People From the Problem
 
 Here's a Python code snippet to demonstrate how the processes mentioned can be used to separate people from the problems in online discussions:
 

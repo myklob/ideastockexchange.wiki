@@ -209,7 +209,7 @@ ivs = inp.allow_pro_con_arguments_for_interest_values(values_interests_needs)
 
 ````
 
-From Bard, from April 1st, 2023
+# Code #2, From Bard, from April 1st, 2023
 ````Python
 Sure, here is a modified version of the code that implements the steps you described:
 

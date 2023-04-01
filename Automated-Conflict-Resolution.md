@@ -17,7 +17,8 @@ Embracing more intentional strategies for open and transparent conflict resoluti
 Automated conflict resolution is a promising tool for promoting democratic values and resolving online disputes. By using objective criteria, focusing on interests rather than positions, [inventing options for mutual gain](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1tS20NXnxbYfYHfhoNZSAnStyGW4La__U/edit), evaluating solutions collectively (not artificially), and promoting reason through Google's PageRank algorithm, we can create a more intelligent and respectful online environment and evidence-based political parties.
 
 
-# Why we must Separate people from the Problems
+# Separate people from the Problems
+## Why we must!
 Automated conflict resolution is a powerful tool that promotes democratic values, conflict resolution, and effective policy selection. One critical process involved in this approach is "Separate People from the Problem," which involves focusing on the issue at hand rather than being sidetracked by people and drama.
 
 Why get bogged down in drama and gossip when we can zero in on the real issues? Political talks can turn into a sticky mess faster than you can say "filibuster." People tend to pick sides based on party loyalty, much like cheering for your home team, regardless of how badly they're playing. However, just as we can't improve our team's performance by overlooking their weaknesses, we can't make informed decisions without facing the facts.
@@ -29,7 +30,7 @@ To ensure transparency, we provide an open process and show our math. Everyone c
 
 So, join us in our mission to evaluate arguments effectively and make well-informed decisions based on facts, not theatrics. With our approach, we can concentrate on the issues that matter and find common ground—even in the most heated political food fights. We believe that our approach can help people make better decisions, based on facts and evidence, rather than on emotion or personal bias.
 
-# How to Separate people from the Problems? 
+## How to Separate people from the Problems? 
 
 We can combine natural language processing (NLP), sentiment analysis, and topic modeling algorithms to separate people from the problem in an automated conflict resolution system. Here's a step-by-step process:
 
@@ -45,7 +46,7 @@ We can combine natural language processing (NLP), sentiment analysis, and topic 
 
 By implementing these techniques, an automated conflict resolution system can promote democratic values and effective policy selection by focusing on issues rather than personal drama.
 
-# Code
+# Code to Separate People From the Problem
 
 Here's a Python code snippet to demonstrate how the processes mentioned can be used to separate people from the problems in online discussions:
 

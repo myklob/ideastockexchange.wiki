@@ -18,7 +18,7 @@ Automated conflict resolution is a promising tool for promoting democratic value
 
 
 # Separate people from the Problems
-## Why we must!
+## Why?
 Automated conflict resolution is a powerful tool that promotes democratic values, conflict resolution, and effective policy selection. One critical process involved in this approach is "Separate People from the Problem," which involves focusing on the issue at hand rather than being sidetracked by people and drama.
 
 Why get bogged down in drama and gossip when we can zero in on the real issues? Political talks can turn into a sticky mess faster than you can say "filibuster." People tend to pick sides based on party loyalty, much like cheering for your home team, regardless of how badly they're playing. However, just as we can't improve our team's performance by overlooking their weaknesses, we can't make informed decisions without facing the facts.
@@ -30,7 +30,7 @@ To ensure transparency, we provide an open process and show our math. Everyone c
 
 So, join us in our mission to evaluate arguments effectively and make well-informed decisions based on facts, not theatrics. With our approach, we can concentrate on the issues that matter and find common ground—even in the most heated political food fights. We believe that our approach can help people make better decisions, based on facts and evidence, rather than on emotion or personal bias.
 
-## How to Separate people from the Problems? 
+## How? 
 
 We can combine natural language processing (NLP), sentiment analysis, and topic modeling algorithms to separate people from the problem in an automated conflict resolution system. Here's a step-by-step process:
 
@@ -146,3 +146,139 @@ Following this process generates Interest Confidence Intervals (ICIs) that prior
 These last two steps produce Interest Validity Scores (IVS).
 
 By following these steps, we can foster a more constructive and productive environment for political discussions, identifying areas of agreement and disagreement and working towards solutions that meet both sides' needs. This process can also help detect potential biases and ensure that our discussions are based on logic and evidence, ultimately leading to a more informed and engaged citizenry by focusing on interests, not positions.
+
+## Code #1, From ChatGPT 4.0
+Here's a Python code outline to implement the algorithm. Please note that this code outline is just a starting point, and you'll need to fill in the details of the specific algorithms and scoring functions mentioned in the description.
+
+````Python
+class InterestNotPosition:
+    def __init__(self):
+        # Initialize any data structures, scores, or algorithms needed
+        pass
+
+    def evaluate_arguments(self, belief_arguments):
+        # Evaluate arguments supporting a particular belief
+        # and identify values or interests (pre-conditions)
+        # Return a list of root motivating interests
+        pass
+
+    def identify_representatives(self, side):
+        # Identify individuals who strongly represent one side of the belief
+        # Request that these individuals share their values, interests, and reasons
+        # Return a list of representative individuals
+        pass
+
+    def reward_values_interests(self, submitted_values_interests):
+        # Reward participants who submit potential values and interests of each side
+        # Return a list of rewarded participants
+        pass
+
+    def reward_agree_disagree(self, reasons, side):
+        # Reward users who post reasons for agreeing or disagreeing
+        # Develop scores to quantify how much each side agrees
+        # Return a list of rewarded users and their scores
+        pass
+
+    def evaluate_effectiveness(self, arguments):
+        # Use algorithms to evaluate the effectiveness of these arguments
+        # Return a list of evaluated arguments
+        pass
+
+    def interest_confidence_intervals(self):
+        # Generate Interest Confidence Intervals (ICIs)
+        # Return ICIs for each side
+        pass
+
+    def allow_pro_con_arguments(self, valid_interests):
+        # Allow pro/con arguments for categorizing or prioritizing interests within hierarchies
+        # Return a list of categorized or prioritized interests
+        pass
+
+    def compare_values(self, values_interests_needs):
+        # Allow pro/con arguments for comparing the value of different values, interests, or needs
+        # Return a list of Interest Validity Scores (IVS)
+        pass
+
+# Example usage:
+
+inp = InterestNotPosition()
+root_motivating_interests = inp.evaluate_arguments(belief_arguments)
+representatives = inp.identify_representatives(side)
+rewarded_participants = inp.reward_values_interests(submitted_values_interests)
+rewarded_users_scores = inp.reward_agree_disagree(reasons, side)
+evaluated_arguments = inp.evaluate_effectiveness(arguments)
+icis = inp.interest_confidence_intervals()
+categorized_prioritized_interests = inp.allow_pro_con_arguments(valid_interests)
+ivs = inp.compare_values(values_interests_needs)
+````
+
+From Bard, from April 1st, 2023
+````Python
+class InterestNotPosition:
+    def __init__(self):
+        # Initialize any data structures, scores, or algorithms needed
+        self.argument_importance_score = None
+        self.interest_preconditions = None
+        self.individual_values_and_interests = None
+        self.agree_disagree_scores = None
+        self.interest_importance_scores = None
+        self.interest_hierarchies = None
+        self.interest_values = None
+        self.interest_validity_scores = None
+
+    def evaluate_arguments(self, belief):
+        # Evaluate arguments supporting a particular belief
+        # and identify values or interests (pre-conditions)
+        # Return a list of root motivating interests
+        self.argument_importance_score = evaluate_arguments(belief)
+        self.interest_preconditions = identify_interest_preconditions(self.argument_importance_score)
+
+    def identify_representatives(self, side):
+        # Identify individuals who strongly represent one side of the belief
+        # Request that these individuals share their values, interests, and reasons
+        # Return a list of representative individuals
+        self.individual_values_and_interests = identify_individual_values_and_interests(belief)
+
+    def reward_values_interests(self, submitted_values_interests):
+        # Reward participants who submit potential values and interests of each side
+        # Return a list of rewarded participants
+        self.reward_participants(submitted_values_interests)
+
+    def reward_agree_disagree(self, reasons, side):
+        # Reward users who post reasons for agreeing or disagreeing
+        # Develop scores to quantify how much each side agrees
+        # Return a list of rewarded users and their scores
+        self.agree_disagree_scores = reward_users_for_agreeing_or_disagreeing(belief)
+
+    def evaluate_effectiveness(self, arguments):
+        # Use algorithms to evaluate the effectiveness of these arguments
+        # Return a list of evaluated arguments
+        self.interest_importance_scores = evaluate_arguments(self.agree_disagree_scores)
+
+    def interest_confidence_intervals(self):
+        # Generate Interest Confidence Intervals (ICIs)
+        # Return ICIs for each side
+        self.interest_confidence_intervals = interest_confidence_intervals(self.interest_importance_scores, self.interest_validity_scores)
+
+    def allow_pro_con_arguments(self, valid_interests):
+        # Allow pro/con arguments for categorizing or prioritizing interests within hierarchies
+        # Return a list of categorized or prioritized interests
+        self.interest_hierarchies = allow_pro_con_arguments_for_interest_hierarchies(belief)
+
+    def compare_values(self, values_interests_needs):
+        # Allow pro/con arguments for comparing the value of different values, interests, or needs
+        # Return a list of Interest Validity Scores (IVS)
+        self.interest_values = allow_pro_con_arguments_for_interest_values(belief)
+
+# Example usage:
+
+inp = InterestNotPosition()
+root_motivating_interests = inp.evaluate_arguments(belief_arguments)
+representatives = inp.identify_representatives(side)
+rewarded_participants = inp.reward_values_interests(submitted_values_interests)
+rewarded_users_scores = inp.reward_agree_disagree(reasons, side)
+evaluated_arguments = inp.evaluate_effectiveness(arguments)
+icis = inp.interest_confidence_intervals()
+categorized_prioritized_interests = inp.allow_pro_con_arguments(valid_interests)
+ivs = inp.compare_values(values_interests_needs)
+````

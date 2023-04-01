@@ -116,3 +116,33 @@ if __name__ == "__main__":
 ````
 
 This code demonstrates text preprocessing, topic modeling, sentiment analysis, and named entity recognition. Note that the code provided is a basic example and may require further refinements to meet specific requirements. You can also integrate the Argument Acceptance Consistency Tracking and other processes mentioned into this code snippet to enhance its functionality.
+
+# Focus on Interests, not Positions
+## Why?
+
+In political discussions, people often prioritize "winning" or obtaining their pre-stated position. Once they focus on a specific solution or their stated position, they fail to entertain alternatives that might be better for both sides.
+
+Professional arbitrators, mediators, and experts in conflict resolution emphasize the importance of focusing on identifying each side's valid stated and unstated interests rather than letting disputing sides repeat why their pre-defined solution or position is the best.
+
+Focusing on interests allows us to be dispassionate evaluators of costs and benefits, rather than blindly adhering to a position out of a desire to "win" or due to confirmation bias, saving face, or other psychological factors.
+
+Even news outlets often fall into the trap of emphasizing winning and losing, which distracts from the possibility of elegant win-win solutions.
+
+Therefore, designing a web forum that can identify the most likely interests or motivations of each side would be highly beneficial. By promoting a more open-minded and constructive approach to discussions, such a forum could facilitate the discovery of mutually agreeable solutions and improve the quality of political discourse.
+
+## How? 
+Our process for concentrating on interests, not positions, consists of several steps:
+1. Evaluate the arguments supporting a particular belief and identify the values or interests (pre-conditions) that must be accepted for those arguments to be valid. This involves utilizing our argument importance score and analyzing pro/con sub-arguments to uncover the root motivating interests.
+2. Identify individuals who strongly represent one side of the belief. Request that these individuals share their values, interests, and reasons for defending that side.
+3. Reward participants who submit the potential values and interests of each side.
+4. Reward users who post reasons for agreeing or disagreeing that each side can be characterized as being motivated by specific interests and motives. 
+5. Develop scores to quantify how much each side agrees with characterizing holding particular values or being motivated by certain interests.
+Use algorithms, such as our modified version of the Google PageRank algorithm, argument-to-conclusion linkage scores, and truth, relevance, and relevance scores, to evaluate the effectiveness of these arguments.
+
+Following this process generates Interest Confidence Intervals (ICIs) that prioritize specific interests for each side. However, additional steps are needed:
+6. Allow pro/con arguments that each valid interest should be categorized or prioritized within different hierarchies (e.g., Maslow's hierarchy of needs).
+7. Allow pro/con arguments that each value is more or less valuable than other values, interests, or needs.
+
+These last two steps produce Interest Validity Scores (IVS).
+
+By following these steps, we can foster a more constructive and productive environment for political discussions, identifying areas of agreement and disagreement and working towards solutions that meet both sides' needs. This process can also help detect potential biases and ensure that our discussions are based on logic and evidence, ultimately leading to a more informed and engaged citizenry by focusing on interests, not positions.

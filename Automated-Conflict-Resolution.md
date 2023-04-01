@@ -147,7 +147,8 @@ These last two steps produce Interest Validity Scores (IVS).
 
 By following these steps, we can foster a more constructive and productive environment for political discussions, identifying areas of agreement and disagreement and working towards solutions that meet both sides' needs. This process can also help detect potential biases and ensure that our discussions are based on logic and evidence, ultimately leading to a more informed and engaged citizenry by focusing on interests, not positions.
 
-### Code #1, From ChatGPT 4.0
+## Code
+### From ChatGPT 4.0
 Here's a Python code outline to implement the algorithm. Please note that this code outline is just a starting point, and you'll need to fill in the details of the specific algorithms and scoring functions mentioned in the description.
 
 ````Python
@@ -209,7 +210,6 @@ ivs = inp.allow_pro_con_arguments_for_interest_values(values_interests_needs)
 
 ````
 
-## Code 
 ### From Bard, from April 1st, 2023
 ````Python
 class InterestNotPosition:

@@ -152,61 +152,87 @@ By following these steps, we can foster a more constructive and productive envir
 Here's a Python code outline to implement the algorithm. Please note that this code outline is just a starting point, and you'll need to fill in the details of the specific algorithms and scoring functions mentioned in the description.
 
 ````Python
-class InterestNotPosition:
-    def __init__(self):
-        # Initialize any data structures, scores, or algorithms needed
-        self.argument_importance_score = None
-        self.interest_preconditions = None
-        self.individual_values_and_interests = None
-        self.agree_disagree_scores = None
-        self.interest_importance_scores = None
-        self.interest_hierarchies = None
-        self.interest_values = None
-        self.interest_validity_scores = None
+import numpy as np
 
-    def evaluate_arguments(self, belief):
-        # Implement the method for evaluating arguments and identifying interest preconditions
-        pass
+# Step 1: Evaluate arguments and identify pre-conditions
+def evaluate_arguments(arguments):
+    # Calculate argument importance score
+    importance_score = np.mean([argument.importance for argument in arguments])
+    # Analyze pro/con sub-arguments to uncover root interests
+    root_interests = []
+    for argument in arguments:
+        if argument.is_pro:
+            root_interests.extend(argument.pro_interests)
+        else:
+            root_interests.extend(argument.con_interests)
+    return importance_score, root_interests
 
-    def identify_individual_values_and_interests(self, side):
-        # Implement the method for identifying individuals who strongly represent one side of the belief
-        pass
+# Step 2: Identify individuals and request values/interests
+def identify_individuals(belief):
+    # Find individuals who strongly represent one side of the belief
+    individuals = belief.get_individuals()
+    for individual in individuals:
+        # Request values, interests, and reasons for defending the side
+        individual.request_values()
+        individual.request_interests()
+        individual.request_reasons()
 
-    def reward_participants(self, submitted_values_interests):
-        # Implement the method for rewarding participants who submit potential values and interests of each side
-        pass
+# Step 3: Reward participants for potential values/interests
+def reward_participants(participants):
+    # Reward participants who submit potential values and interests
+    for participant in participants:
+        if participant.has_submitted_interests:
+            participant.reward()
 
-    def reward_users_for_agreeing_or_disagreeing(self, reasons, side):
-        # Implement the method for rewarding users who post reasons for agreeing or disagreeing
-        pass
+# Step 4: Reward users for agreeing/disagreeing with interests/motives
+def reward_users(users):
+    # Develop scores to quantify agreement with characterizing values/interests
+    for user in users:
+        user.calculate_agreement_scores()
+        # Reward users who post reasons for agreeing/disagreeing
+        if user.has_posted_reasons:
+            user.reward()
 
-    def evaluate_arguments_effectiveness(self, arguments):
-        # Implement the method for evaluating the effectiveness of the arguments using the required algorithms
-        pass
+# Step 5: Use algorithms to evaluate arguments
+def evaluate_arguments_with_algorithms(arguments):
+    # Use algorithms to evaluate relative performance of pro/con arguments
+    pagerank_scores = pagerank_algorithm(arguments)
+    linkage_scores = argument_to_conclusion_linkage_algorithm(arguments)
+    truth_scores = truth_algorithm(arguments)
+    relevance_scores = relevance_algorithm(arguments)
+    # Combine scores to generate overall performance score
+    performance_scores = (pagerank_scores + linkage_scores + truth_scores + relevance_scores) / 4
+    return performance_scores
 
-    def interest_confidence_intervals(self):
-        # Implement the method for generating Interest Confidence Intervals (ICIs)
-        pass
+# Step 6: Categorize and prioritize interests
+def categorize_interests(interests):
+    # Allow interests to be categorized/prioritized within different hierarchies
+    hierarchy_scores = hierarchy_algorithm(interests)
+    return hierarchy_scores
 
-    def allow_pro_con_arguments_for_interest_hierarchies(self, valid_interests):
-        # Implement the method for allowing pro/con arguments for categorizing or prioritizing interests within hierarchies
-        pass
+# Step 7: Indicate degree of importance for each interest
+def indicate_importance(interests):
+    # Allow interests to be more/less important than other values/interests/needs
+    importance_scores = importance_algorithm(interests)
+    return importance_scores
 
-    def allow_pro_con_arguments_for_interest_values(self, values_interests_needs):
-        # Implement the method for allowing pro/con arguments for comparing the value of different values, interests, or needs
-        pass
+# Generate Interest Attribution Confidence Intervals (IACI)
+def generate_iaci(belief):
+    importance_score, root_interests = evaluate_arguments(belief.arguments)
+    identify_individuals(belief)
+    reward_participants(belief.participants)
+    reward_users(belief.users)
+    performance_scores = evaluate_arguments_with_algorithms(belief.arguments)
+    hierarchy_scores = categorize_interests(root_interests)
+    importance_scores = indicate_importance(root_interests)
+    iaci = (importance_score, performance_scores, hierarchy_scores, importance_scores)
+    return iaci
 
-# Example usage:
-
-inp = InterestNotPosition()
-root_motivating_interests = inp.evaluate_arguments(belief_arguments)
-representatives = inp.identify_individual_values_and_interests(side)
-rewarded_participants = inp.reward_participants(submitted_values_interests)
-rewarded_users_scores = inp.reward_users_for_agreeing_or_disagreeing(reasons, side)
-evaluated_arguments = inp.evaluate_arguments_effectiveness(arguments)
-icis = inp.interest_confidence_intervals()
-categorized_prioritized_interests = inp.allow_pro_con_arguments_for_interest_hierarchies(valid_interests)
-ivs = inp.allow_pro_con_arguments_for_interest_values(values_interests_needs)
+# Generate Interest Validity Scores (IVS)
+def generate_ivs(iaci):
+    hierarchy_scores, importance_scores = iaci[2], iaci[3]
+    ivs = (hierarchy_scores, importance_scores)
+    return ivs
 
 ````
 

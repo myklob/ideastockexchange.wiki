@@ -131,21 +131,18 @@ Even news outlets often fall into the trap of emphasizing winning and losing, wh
 Therefore, designing a web forum that can identify the most likely interests or motivations of each side would be highly beneficial. By promoting a more open-minded and constructive approach to discussions, such a forum could facilitate the discovery of mutually agreeable solutions and improve the quality of political discourse.
 
 ## How? 
-Our process for concentrating on interests, not positions, consists of several steps:
+Our process for focusing on interests, not positions, involves the following steps:
 1. Evaluate the arguments supporting a particular belief and identify the values or interests (pre-conditions) that must be accepted for those arguments to be valid. This involves utilizing our argument importance score and analyzing pro/con sub-arguments to uncover the root motivating interests.
 2. Identify individuals who strongly represent one side of the belief. Request that these individuals share their values, interests, and reasons for defending that side.
 3. Reward participants who submit the potential values and interests of each side.
-4. Reward users who post reasons for agreeing or disagreeing that each side can be characterized as being motivated by specific interests and motives. 
-5. Develop scores to quantify how much each side agrees with characterizing holding particular values or being motivated by certain interests.
-Use algorithms, such as our modified version of the Google PageRank algorithm, argument-to-conclusion linkage scores, and truth, relevance, and relevance scores, to evaluate the effectiveness of these arguments.
+4. Reward users who post reasons for agreeing or disagreeing that each side can be characterized as being motivated by specific interests and motives. Develop scores to quantify how much each side agrees with characterizing holding particular values or being motivated by certain interests.
+5. Use algorithms, such as our modified version of the Google PageRank algorithm, argument-to-conclusion linkage scores, and truth, relevance, and relevance scores, to evaluate the relative performance of the pro/con arguments.
+6. Allow pro/con arguments that each interest or value should be categorized or prioritized within different hierarchies (e.g., Maslow's hierarchy of needs). The performance of these arguments is used to categorize the interest.
+7. Allow pro/con arguments that each interest or value is more or less important than other values, interests, or needs. The performance of these arguments is used to indicate the degree to which the motives of each side are essential.
 
-Following this process generates Interest Confidence Intervals (ICIs) that prioritize specific interests for each side. However, additional steps are needed:
-6. Allow pro/con arguments that each valid interest should be categorized or prioritized within different hierarchies (e.g., Maslow's hierarchy of needs).
-7. Allow pro/con arguments that each value is more or less valuable than other values, interests, or needs.
+Following these steps generates Interest Attribution Confidence Intervals (IACI), which indicate the strength of the evidence that we have accurately identified the interests of each side. Interest Validity Scores (IVS) are then produced in the last two steps, which indicate the categorization and prioritization of interests.
 
-These last two steps produce Interest Validity Scores (IVS).
-
-By following these steps, we can foster a more constructive and productive environment for political discussions, identifying areas of agreement and disagreement and working towards solutions that meet both sides' needs. This process can also help detect potential biases and ensure that our discussions are based on logic and evidence, ultimately leading to a more informed and engaged citizenry by focusing on interests, not positions.
+By following this process, we can create a more constructive and productive environment for political discussions, identifying areas of agreement and disagreement and working towards solutions that meet both sides' needs. This process can also help detect potential biases and ensure that our discussions are based on logic and evidence, ultimately leading to a more informed and engaged citizenry. Focusing on interests, not positions, is crucial for achieving this goal.
 
 ## Code
 ### From ChatGPT 4.0

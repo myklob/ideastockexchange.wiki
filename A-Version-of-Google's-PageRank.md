@@ -9,8 +9,10 @@ Using ReasonRank in a pro/con forum would be an effective way to evaluate the st
 ReasonRank, in combination with user feedback and open discussion, has the potential to revolutionize the way we evaluate arguments and make decisions.
 
 # Variables Need to Program Reason Rank: 
+The reason_rank function takes a number of arguments, including:
+
 Below are a list of variables:
-1. M (M_pro and M_con): The adjacency matrix for arguments where M[i, j] represents the link from argument j to argument i for pro and con arguments, respectively. he adjacency matrix is a fundamental concept in graph theory, which is also used in Google's PageRank algorithm.
+1. M (M_pro and M_con): The adjacency matrix for arguments where M[i, j] represents the link from argument j to argument i for pro and con arguments, respectively. The adjacency matrix is a fundamental concept in graph theory, which is also used in Google's PageRank algorithm.
 2. M_linkage_Pro and M_Linkage_Con: The adjacency matrices for argument-to-conclusion linkage, where M_linkage_Pro[i, j] and M_linkage_Con[i, j] represent the link from linkage argument j to pro or con argument i, respectively.  These matrices help determine how strongly each argument is connected to the overall conclusion.
 3. uniqueness_scores_Pro and uniqueness_Scores_con: A vector containing the uniqueness scores for arguments.
 4. initial_scores_Pro and initial_scores_con: A vector containing the initial scores for arguments.

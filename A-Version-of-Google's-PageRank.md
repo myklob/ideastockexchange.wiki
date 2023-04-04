@@ -9,6 +9,7 @@ Using ReasonRank in a pro/con forum would be an effective way to evaluate the st
 ReasonRank, in combination with user feedback and open discussion, has the potential to revolutionize the way we evaluate arguments and make decisions.
 
 # Variables Need to Program Reason Rank: 
+Below are a list of variables:
 1. M (M_pro and M_con): The adjacency matrix for arguments where M[i, j] represents the link from argument j to argument i for pro and con arguments, respectively. he adjacency matrix is a fundamental concept in graph theory, which is also used in Google's PageRank algorithm.
 2. M_linkage_Pro and M_Linkage_Con: The adjacency matrices for argument-to-conclusion linkage, where M_linkage_Pro[i, j] and M_linkage_Con[i, j] represent the link from linkage argument j to pro or con argument i, respectively.  These matrices help determine how strongly each argument is connected to the overall conclusion.
 3. uniqueness_scores_Pro and uniqueness_Scores_con: A vector containing the uniqueness scores for arguments.
@@ -19,4 +20,52 @@ ReasonRank, in combination with user feedback and open discussion, has the poten
 8. v: A vector containing the argument scores at a specific iteration (separate for pro, con, and linkage arguments).
 9. M_hat: The modified adjacency matrix for arguments, which includes the damping factor (separate for pro, con, and linkage arguments).
 10. adjusted_v: The final adjusted argument scores, considering the linkage and uniqueness scores (separate for pro and con arguments). 
+
+# Code
+
+````python
+import numpy as np
+
+def reason_rank(M_pro, M_con, M_linkage_pro, M_linkage_con, uniqueness_scores_pro, uniqueness_scores_con, initial_scores_pro, initial_scores_con, num_iterations=100, d=0.85):
+    
+    N_pro = len(initial_scores_pro)
+    N_con = len(initial_scores_con)
+    
+    v_pro = initial_scores_pro.copy()
+    v_con = initial_scores_con.copy()
+    
+    M_hat_pro = d * M_pro + (1 - d) / N_pro * np.ones((N_pro, N_pro))
+    M_hat_con = d * M_con + (1 - d) / N_con * np.ones((N_con, N_con))
+
+    M_hat_linkage_pro = d * M_linkage_pro + (1 - d) / N_pro * np.ones((N_pro, N_pro))
+    M_hat_linkage_con = d * M_linkage_con + (1 - d) / N_con * np.ones((N_con, N_con))
+    
+    for _ in range(num_iterations):
+        v_pro = M_hat_pro @ v_pro
+        v_con = M_hat_con @ v_con
+
+        v_linkage_pro = M_hat_linkage_pro @ v_pro
+        v_linkage_con = M_hat_linkage_con @ v_con
+
+    adjusted_v_pro = v_pro * uniqueness_scores_pro * v_linkage_pro
+    adjusted_v_con = v_con * uniqueness_scores_con * v_linkage_con
+
+    return adjusted_v_pro, adjusted_v_con
+
+# Example usage
+# Replace these example matrices and vectors with your actual data
+M_pro = np.array([[0, 1], [1, 0]])
+M_con = np.array([[0, 1], [1, 0]])
+M_linkage_pro = np.array([[1, 0], [0, 1]])
+M_linkage_con = np.array([[1, 0], [0, 1]])
+uniqueness_scores_pro = np.array([1, 1])
+uniqueness_scores_con = np.array([1, 1])
+initial_scores_pro = np.array([1, 1])
+initial_scores_con = np.array([1, 1])
+
+adjusted_v_pro, adjusted_v_con = reason_rank(M_pro, M_con, M_linkage_pro, M_linkage_con, uniqueness_scores_pro, uniqueness_scores_con, initial_scores_pro, initial_scores_con)
+
+print("Adjusted Pro Argument Scores: ", adjusted_v_pro)
+print("Adjusted Con Argument Scores: ", adjusted_v_con)
+````
 

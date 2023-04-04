@@ -23,6 +23,23 @@ Below are a list of variables:
 9. M_hat: The modified adjacency matrix for arguments, which includes the damping factor (separate for pro, con, and linkage arguments).
 10. adjusted_v: The final adjusted argument scores, considering the linkage and uniqueness scores (separate for pro and con arguments). 
 
+# Explanation
+
+The function first calculates the modified adjacency matrices, M_hat_pro and M_hat_con, which are used to calculate the scores of the arguments at each iteration of the algorithm. The modified adjacency matrices are calculated as follows:
+
+Mhat =d∗M+(1−d)/N∗I
+
+where:
+
+M is the adjacency matrix.
+d is the damping factor.
+N is the number of arguments.
+I is the identity matrix.
+
+The function then iterates for the specified number of iterations, num_iterations. At each iteration, the scores of the arguments are calculated as follows:
+
+
+
 # Code
 
 ````python

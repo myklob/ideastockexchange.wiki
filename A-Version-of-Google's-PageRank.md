@@ -25,6 +25,8 @@ Below are a list of variables:
 
 # Code
 
+Sample Code: 
+
 ````python
 import numpy as np
 

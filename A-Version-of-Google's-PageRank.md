@@ -23,23 +23,6 @@ Below are a list of variables:
 9. M_hat: The modified adjacency matrix for arguments, which includes the damping factor (separate for pro, con, and linkage arguments).
 10. adjusted_v: The final adjusted argument scores, considering the linkage and uniqueness scores (separate for pro and con arguments). 
 
-# Explanation
-
-The function first calculates the modified adjacency matrices, M_hat_pro and M_hat_con, which are used to calculate the scores of the arguments at each iteration of the algorithm. The modified adjacency matrices are calculated as follows:
-
-Mhat =d∗M+(1−d)/N∗I
-
-where:
-
-M is the adjacency matrix.
-d is the damping factor.
-N is the number of arguments.
-I is the identity matrix.
-
-The function then iterates for the specified number of iterations, num_iterations. At each iteration, the scores of the arguments are calculated as follows:
-
-
-
 # Code
 
 ````python
@@ -88,3 +71,37 @@ print("Adjusted Pro Argument Scores: ", adjusted_v_pro)
 print("Adjusted Con Argument Scores: ", adjusted_v_con)
 ````
 
+
+# Explanation
+Variable Development
+The function starts by calculating the modified adjacency matrices, M_hat_pro and M_hat_con, which are used to compute the scores of the arguments at each iteration of the algorithm. The modified adjacency matrices are calculated using the following formula:
+M_hat = d * M + (1 - d) / N * I
+where:
+M is the adjacency matrix.
+d is the damping factor.
+N is the number of arguments.
+I is the identity matrix.
+The function then iterates for the specified number of iterations, num_iterations. At each iteration, the scores of the arguments are updated as follows:
+v = M_hat @ v
+where:
+v is the vector of argument scores.
+M_hat is the modified adjacency matrix.
+Finally, the function returns the adjusted argument scores, calculated as:
+adjusted_v = v * uniqueness_scores * v_linkage
+where:
+adjusted_v is the vector of adjusted argument scores.
+v is the vector of argument scores.
+uniqueness_scores is a vector containing the uniqueness scores for arguments.
+v_linkage is a vector containing the linkage scores for arguments.
+The example usage shows how to use the reason_rank function to calculate the adjusted argument scores for a set of pro and con arguments. The example code uses the following data:
+M_pro = np.array([[0, 1], [1, 0]])
+M_con = np.array([[0, 1], [1, 0]])
+M_linkage_pro = np.array([[1, 0], [0, 1]])
+M_linkage_con = np.array([[1, 0], [0, 1]])
+uniqueness_scores_pro = np.array([1, 1])
+uniqueness_scores_con = np.array([1, 1])
+initial_scores_pro = np.array([1, 1])
+initial_scores_con = np.array([1, 1])
+The output of the example code is:
+Adjusted Pro Argument Scores: [1.0, 1.0]
+Adjusted Con Argument Scores: [1.0, 1.0]

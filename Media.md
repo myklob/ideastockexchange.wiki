@@ -84,6 +84,7 @@ Where:
 
 * BIS = The Book Importance Score. This score is a measure of the book's overall relevance and influence, and it is calculated by taking into account several different factors. Here is a more detailed breakdown: Sales Score (SS): This score represents how popular a book is, and it is determined by the number of copies that have been sold. A higher sales score implies that the book has reached a larger audience and therefore might have a more significant impact. Review Score (RS): This score reflects how well the book has been received by its readers and critics. It is calculated by aggregating ratings and reviews from various book review platforms, such as Goodreads and Amazon. A higher review score suggests that the readers and critics have found the book to be of high quality and value. Citation Score (CS): This score indicates the book's influence in the academic world or its relevant field. It is calculated based on the number of times the book has been cited in academic papers, other books, or influential articles. A higher citation score suggests that the book's ideas and arguments have had a substantial impact on its field. By considering these factors, the BIS provides a comprehensive measure of a book's importance. This makes it a valuable component of our overall scoring system, allowing us to better assess the potential impact of a book on the beliefs it supports or challenges.
 
+````python
 Overall Code
 def calculate_BAS(books):
     BAS = 0

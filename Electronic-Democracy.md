@@ -42,13 +42,13 @@ At our Policy Analysis Algorithm, we use this same approach to develop a set of 
 # Pragmatic Democracy 
 The notion that optimal policies are identified by a community of knowledgeable and logical individuals with the requisite education, intelligence, and resources to conduct thorough research. The aim is to pinpoint policies that are most efficient in terms of producing greater benefits while minimizing costs and risks, based on evidence and data. In other words, the community collaborates to identify policies that are pragmatic and viable, and that will generate the greatest favorable effects on society.
 
-#Finding Common Ground and Balancing Conflicting Principles
+# Finding Common Ground and Balancing Conflicting Principles
 
 We require a political party that can effectively manage and balance competing principles. This involves establishing processes that utilize objective criteria to determine when certain principles should be prioritized over others. Such an approach is more effective than the current tendency to alternate between extreme viewpoints that only consider the benefits of one side and the costs of the other.
 
 The aim of this GitHub repository is to develop an open-source web forum to support this movement.
 
-#Moving Beyond Political Dogma
+# Moving Beyond Political Dogma
 
 Many political debates center around conflicting principles and ideologies, such as big government versus small government or justice versus mercy. However, history has shown us that simply promoting a particular political dogma or principle is not always effective in solving complex problems.
 
@@ -60,7 +60,7 @@ Unfortunately, many political parties and special interest groups rely on ineffe
 
 Democracy is a system for processing conflicts in which outcomes depend on the actions of participants, but no single force controls what occurs and its outcomes. By focusing on effective processes rather than political dogma, we can build a better society that promotes the common good.
 
-#Promoting Process-Based Politics
+# Promoting Process-Based Politics
 
 Rather than preaching political dogma, political parties should focus on supporting proven algorithms, processes, and rules that promote better thinking, debate, reasoning, and conclusions. These processes could include separation of powers, the scientific method, cost-benefit analysis, logic validation, bias removal, methods used in conflict resolution, voting reform, quality promotion, transparency, and deliberative democracy.
 
@@ -68,7 +68,7 @@ We need political parties to function as groups and organizations that compete w
 
 The aim of this GitHub is to build an open-source forum that facilitates this process-based politics.
 
-#Processes for Effective Decision-Making
+# Processes for Effective Decision-Making
 
 Political parties should focus on promoting decision-making processes and procedures instead of endorsing specific policies or dogmas. The Republican Party was intended to advance the process of representation, while the Democratic Party was meant to promote democracy, group participation, and crowdsourcing. However, these parties have become entrenched in dogma, with one advocating for big government and the other for small government, and one being pro-abortion and the other anti-abortion.
 
@@ -78,7 +78,7 @@ Decision-making processes could include separation of powers, the scientific met
 
 The goal of this GitHub is to build an open-source forum that enables and empowers effective decision-making processes.
 
-#Why?
+# Why?
 
 It would be impractical to run Wikipedia using a pure direct-democracy model. For instance, requiring everyone to take a stance on every wording change to every article would be unworkable. Instead, Wikipedia allows individuals to contribute to the collective knowledge in their own time and manner. Similarly, the public cannot be expected to learn about and vote on every issue, but individuals should be able to promote public understanding of the best path forward as they see fit, much like how Wikipedia functions.
 

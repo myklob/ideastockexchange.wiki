@@ -1,4 +1,4 @@
-#Belief and Argument Stability Scores 
+# Belief and Argument Stability Scores 
 
 The Belief Stability Score (BSS) measures the stability and reliability of a belief's score over time, considering how a group of well-informed and reasonable users would engage with the most critical pro/con arguments to achieve consensus or equilibrium. Although it's unlikely to assemble a perfect group of such users, we can provide ordinary people with a framework and tools that encourage techniques taught in conflict resolution, formal logic, and cost-benefit analysis. We will also leverage every available tool to measure, identify, and promote reasoning and conflict resolution techniques.
 

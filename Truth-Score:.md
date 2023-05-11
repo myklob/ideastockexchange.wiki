@@ -1,4 +1,4 @@
-# Truth Score: Integrating Logical Fallacy and Evidence Verification Scores
+# Integrating Logical Fallacy and Evidence Verification Scores
 
 Welcome to a revolutionary concept in argument evaluation - the integration of the Logical Fallacy Score and the Evidence Verification Score. Our approach quantifies the strength of an argument by scrutinizing its logical integrity and empirical validation. The Logical Fallacy Score measures the impact of identified logical fallacies within an argument, while the Evidence Verification Score assesses the degree of independent corroboration, through rigorous methods like blind studies and scenario comparisons. Together, these scores not only elevate the accuracy and rationality of our beliefs but also promise a new era of intellectual discourse. We invite bright minds to join us in coding this vision into reality, unlocking the potential to change how we debate, learn, and grow. 
 

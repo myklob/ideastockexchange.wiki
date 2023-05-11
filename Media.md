@@ -97,7 +97,10 @@ def calculate_BAS(books):
         BAS += BLS * BTS * BUS * BIS
 
     return BAS
+````
+
 # Book Linkage Code 1
+````python
 # An example code for calculating the BTS in Python. This code assumes that you have a list of arguments for Logical Soundness and Verifiability, each with a pro score and a con score. In this code, we first calculate the score for Logical Soundness (LS) and Verifiability (VS) by summing the difference between pro scores and con scores for each argument. Then, we calculate the average of LS and VS to get the BTS. 
 def calculate_BLS(book):
     BLS = 0
@@ -107,8 +110,10 @@ def calculate_BLS(book):
         con_arg_score = calculate_con_arg_score_for_linkage(point)
         BLS += pro_arg_score - con_arg_score
     return BLS
+````
 
 # Book Linkage Code 2
+````python
 def calculate_BLS(linkage_args):
     BLS = sum([arg['pro_score'] - arg['con_score'] for arg in linkage_args])
     return BLS
@@ -121,9 +126,11 @@ linkage_args = [
 
 BLS = calculate_BLS(linkage_args)
 print(BLS)
-
+''''
 
 #Book Truth Code
+
+````python
 def calculate_BTS(logical_soundness_args, verifiability_args):
     LS = sum([arg['pro_score'] - arg['con_score'] for arg in logical_soundness_args])
     VS = sum([arg['pro_score'] - arg['con_score'] for arg in verifiability_args])
@@ -148,9 +155,10 @@ verifiability_args = [
 
 BTS = calculate_BTS(logical_soundness_args, verifiability_args)
 print(BTS)
-
+````
 
 # Book Uniqueness Score
+````python
 def calculate_BUS(uniqueness_args):
     BUS = sum([arg['pro_score'] - arg['con_score'] for arg in uniqueness_args])
     return BUS
@@ -163,9 +171,11 @@ uniqueness_args = [
 
 BUS = calculate_BUS(uniqueness_args)
 print(BUS)
-
+````
 
 # Book Importance Score
+````python
+
 def calculate_BIS(SS, RS, CS):
     # You may want to normalize or weight these scores depending on your specific needs
     BIS = (SS + RS + CS) / 3
@@ -177,9 +187,7 @@ CS = 9  # Citation Score
 
 BIS = calculate_BIS(SS, RS, CS)
 print(BIS)
-
-
-Boo
+````
 
 
 I'd appreciate your feedback on this approach and its potential effectiveness in promoting well-examined ideas.

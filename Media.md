@@ -49,7 +49,7 @@ Validity Score: Assign a score between 0 and 1 based on the performance of the a
 * The value of incorporating different forms of media in arguments
 * Improving decision-making and understanding diverse perspectives through media inclusion
 
-#Book Accuracy Score (BAS)
+# Book Accuracy Score (BAS)
 
 We use various scores for books. One of them, the Book Accuracy Score, impacts the overall belief score. We operate under the assumption that superior ideas tend to be defended by better books, while inferior ideas often face criticism from higher-quality books. This is partly because books provide ample space for thorough exploration of complex ideas. Exceptional books, regardless of their stance, offer numerous well-structured and logically sound arguments, allowing us to score and rank their accuracy.
 

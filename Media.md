@@ -74,7 +74,7 @@ We also look at whether a book's quality relates to the sophistication of its id
 
 Here's the best equation I've come up with for adding points to a belief based on the number and quality of books suggested as reasons to support or disagree with a conclusion:
 
-# Book Accuracy Score (BAS) = Σ(BLS*BTS*BUS*BIS) 
+# Book Accuracy Score (BAS) = Σ(BLS x BTS x BUS x BIS) 
 
 Where: 
 * BLS = Book Linkage Score. This score represents the cumulative performance of each point in the book that is said to support or oppose different beliefs. Therefore a single book, will have different "linkage scores" to different beliefs, depending on the book. This linkage, or relevance score measures the book's content's alignment with each belief being evaluated. For each point, we calculate the difference between the scores of arguments agreeing that the book supports the belief and the scores of arguments disagreeing. This is summed across all points in the book to provide the overall BLS. In other words: BLS = Σ(Pro Argument Score for Linkage of each point - Con Argument Score for Linkage of each point). This will show up for each idea as a list of books that agree or disagree, with columns for "linkage" score between each belief, and those books that can be said to support the idea. 
@@ -84,8 +84,9 @@ Where:
 
 * BIS = The Book Importance Score. This score is a measure of the book's overall relevance and influence, and it is calculated by taking into account several different factors. Here is a more detailed breakdown: Sales Score (SS): This score represents how popular a book is, and it is determined by the number of copies that have been sold. A higher sales score implies that the book has reached a larger audience and therefore might have a more significant impact. Review Score (RS): This score reflects how well the book has been received by its readers and critics. It is calculated by aggregating ratings and reviews from various book review platforms, such as Goodreads and Amazon. A higher review score suggests that the readers and critics have found the book to be of high quality and value. Citation Score (CS): This score indicates the book's influence in the academic world or its relevant field. It is calculated based on the number of times the book has been cited in academic papers, other books, or influential articles. A higher citation score suggests that the book's ideas and arguments have had a substantial impact on its field. By considering these factors, the BIS provides a comprehensive measure of a book's importance. This makes it a valuable component of our overall scoring system, allowing us to better assess the potential impact of a book on the beliefs it supports or challenges.
 
+
+# Overall Code
 ````python
-Overall Code
 def calculate_BAS(books):
     BAS = 0
     for book in books:
@@ -128,7 +129,7 @@ BLS = calculate_BLS(linkage_args)
 print(BLS)
 ''''
 
-#Book Truth Code
+# Book Truth Code
 
 ````python
 def calculate_BTS(logical_soundness_args, verifiability_args):
@@ -192,17 +193,22 @@ print(BIS)
 
 I'd appreciate your feedback on this approach and its potential effectiveness in promoting well-examined ideas.
 Below is an explanation of each term:
-B = Books that have been said to support or oppose the given conclusion
-BS = Book Score, which can take into account the number of books sold, scores given by book reviewers, etc.
-BLS = Book Link Score, which evaluates how well a book supports the proposed belief. Each argument that a book supports a belief becomes its own argument, and the book's "linkage score" is assigned points based on the equation provided above.
+* B = Books that have been said to support or oppose the given conclusion
+* BS = Book Score, which can take into account the number of books sold, scores given by book reviewers, etc.
+* BLS = Book Link Score, which evaluates how well a book supports the proposed belief. Each argument that a book supports a belief becomes its own argument, and the book's "linkage score" is assigned points based on the equation provided above.
+
 Equations
+
 Here's a suggested algorithm:
+
 Developing a comprehensive book score can be an intricate process, as it should ideally consider numerous factors to reflect a book's overall quality, relevance, and influence. Here's a suggested algorithm:
-Sales Score (SS): Reflects the popularity of the book. This can be determined based on the number of copies sold. A higher number of sales would translate to a higher score.
-Review Score (RS): Reflects the reception of the book by readers and critics. This can be determined by aggregating scores from book review platforms like Goodreads, Amazon, etc. The average rating can then be normalized on a scale of your choice, say 0-10 or 0-100.
+* Sales Score (SS): Reflects the popularity of the book. This can be determined based on the number of copies sold. A higher number of sales would translate to a higher score.
+* Review Score (RS): Reflects the reception of the book by readers and critics. This can be determined by aggregating scores from book review platforms like Goodreads, Amazon, etc. The average rating can then be normalized on a scale of your choice, say 0-10 or 0-100.
 Relevance Score (RelS): Measures how much the book's content is related to the belief being evaluated. This can be determined by analyzing the book's synopsis, key themes, and arguments.
-Citation Score (CS): Reflects the influence of the book in academia or the relevant field. This can be determined by the number of times the book is cited in academic papers, other books, or influential articles.
+* Citation Score (CS): Reflects the influence of the book in academia or the relevant field. This can be determined by the number of times the book is cited in academic papers, other books, or influential articles.
+
 Once you have these individual scores, you could combine them to get the final Book Score (BS). One possible way of combining could be a weighted average, for example:
-BS = w1SS + w2RS + w3RelS + w4CS
+* BS = w1SS + w2RS + w3RelS + w4CS
+
 Here, w1, w2, w3, and w4 are weights that sum up to 1 and reflect the importance you attribute to each component of the score. For instance, if you believe sales and reviews are the most significant factors, you could assign them higher weights.
 This is just one way to approach creating a book score, and the algorithm can be further refined or adjusted based on your specific needs or the available data. Remember to normalize each component to ensure that they contribute fairly to the final score, despite having potentially different scales and distributions.

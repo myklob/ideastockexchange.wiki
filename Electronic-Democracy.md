@@ -85,3 +85,7 @@ It would be impractical to run Wikipedia using a pure direct-democracy model. Fo
 There simply isn't enough time and resources to thoroughly debate every issue all the time with everyone involved. To address this limitation, democracies have traditionally relied on representatives chosen by the public. However, the technology for crowdsourcing democracy was not available in the past.
 
 Representative democracy is not inherently problematic, but we need political parties that prioritize data and follow it to determine the best course of action.
+
+# External Links: 
+# https://en.wikipedia.org/wiki/Evidence-based_legislation
+# https://en.wikipedia.org/wiki/Evidence-based_policy

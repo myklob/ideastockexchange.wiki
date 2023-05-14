@@ -87,5 +87,5 @@ There simply isn't enough time and resources to thoroughly debate every issue al
 Representative democracy is not inherently problematic, but we need political parties that prioritize data and follow it to determine the best course of action.
 
 # External Links: 
-# https://en.wikipedia.org/wiki/Evidence-based_legislation
-# https://en.wikipedia.org/wiki/Evidence-based_policy
+* https://en.wikipedia.org/wiki/Evidence-based_legislation
+* https://en.wikipedia.org/wiki/Evidence-based_policy

@@ -1,3 +1,11 @@
+This groundbreaking platform heralds a new era in conflict resolution, introducing a systematic, discourse-driven approach inspired by Wikipedia's collaborative editing system. The proposed platform empowers individuals to actively participate in resolving conflicts, transcending mere dialogue facilitation by incorporating an organized framework that automates the resolution process.
+
+Users engage by evaluating the potential benefits and drawbacks of each proposed solution. These assessments are guided by a rigorous grading system that meticulously scrutinizes the robustness of supporting data, the coherence of reasoning, and the pertinence of the information presented. This unwavering focus on empirical data and meticulous analysis underscores the platform's steadfast commitment to fostering well-informed resolutions.
+
+At the core of this operation lies a dynamic interface that interweaves beliefs and contentions regarding the likelihood of each cost or benefit into an intricate matrix. Employing a ranking algorithm akin to Google's PageRank, the platform meticulously appraises and sequences conclusions based on the strength of the evidence supporting or challenging them. This ensures that whenever an underlying belief is challenged or endorsed, the platform recalibrates the relevance of all dependent conclusions. This responsive configuration guarantees that outcomes consistently align with the latest and most persuasive evidence.
+
+This is how we’ll do it:
+
 Online conflict resolution and arbitration techniques can be employed to foster democratic values, effective conflict resolution, and the selection of optimal policies. "Getting to Yes," a book by Roger Fisher and William Ury of the Harvard Negotiation Project, presents a method of "principled negotiation," often called "Conflict Resolution." The book provides a proven, step-by-step strategy for reaching mutually acceptable agreements in every conflict. Automating these steps through a well-designed web forum can enable the internet to support democracy rather than hinder it.
 
 Moreover, we can combine online conflict resolution with Collective Intelligence techniques (not AI) and Google's PageRank algorithm to evaluate solutions, encourage reason, and build a better society.

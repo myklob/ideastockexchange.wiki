@@ -19,65 +19,62 @@ There are several common types of fallacious arguments that are often used to su
 By identifying and avoiding these fallacies, individuals can contribute to a more rigorous and evidence-based decision-making process, which can ultimately lead to a more effective political system and better-informed public opinion. The Logical Fallacy Score allows for the identification of specific fallacious arguments and promotes critical thinking and reasoned discourse.
 
 ## Algorithm
-1. Identify a list of common logical fallacies.
-2. Allow users to flag arguments that may contain these logical fallacies.
-3. Enable users to share evidence and reasoning to support or weaken the belief that the argument identified in step #2 contains a logical fallacy. 
-4. Develop a system to automatically flag arguments that are similar to other statements already flagged as containing a logical fallacy.
-5. Create a machine learning algorithm to detect language patterns that may indicate a particular fallacy.
-6. For each argument flagged as containing a logical fallacy, evaluate the score of logical fallacy sub-arguments that support or weaken the belief that the argument contains a logical fallacy. 
-7. Use the results of these evaluations to assign a Logical Fallacy Score confidence interval.
+1. Compile a comprehensive list of widely recognized logical fallacies.
+2. Implement a feature allowing users to mark specific arguments as potentially containing one or more of these logical fallacies.
+3. Provide a platform for users to present evidence and rational discourse either supporting or contesting the assertion that the flagged argument embodies a logical fallacy.
+4. Design an automated system capable of identifying and flagging arguments that exhibit similarities to others already marked for logical fallacies.
+5. Develop a machine learning algorithm tailored to recognize and highlight linguistic patterns and structures commonly associated with logical fallacies.
+6. Conduct a thorough evaluation of each argument flagged for containing a logical fallacy, assessing the strength and validity of sub-arguments for or against the presence of the fallacy in question.
+7. Aggregate the findings from these assessments to determine a Logical Fallacy Score, represented as a confidence interval, reflecting the likelihood of the argument containing the identified fallacy.
 
 It's important to note that the Logical Fallacy Score is just one of many algorithms used to evaluate each argument. We will also use other algorithms to determine the strength of the evidence supporting each argument, the equivalency of similar arguments, and more. The Logical Fallacy Score is designed to identify arguments that contain logical fallacies, which can weaken their overall credibility. By assessing the score of sub-arguments that contain fallacies, we can better evaluate the strength of an argument and make more informed decisions based on the evidence presented.
 
 ## Code
-```Python
-# Define a list of common logical fallacies
+# List of common logical fallacies
 logical_fallacies = ['ad hominem', 'appeal to authority', 'red herring', 'false cause']
 
-# Define a dictionary to store arguments and their logical fallacy scores
+# Dictionary to store arguments with their logical fallacy scores and evidence
 argument_scores = {}
 
-# Define a function to evaluate the score of a sub-argument for a given logical fallacy
-def evaluate_sub_argument_score(argument, fallacy):
-    # Implement your algorithm for evaluating the score of a sub-argument for a given logical fallacy
-    # ...
-    # Return the score of the sub-argument for the given logical fallacy
-    return score
-
-# Define a function to evaluate the logical fallacy score for an argument
-def evaluate_argument_score(argument):
-    # Initialize the logical fallacy score to 0
+# Function to evaluate the score of a sub-argument for a specific logical fallacy
+def evaluate_sub_argument_score(argument, fallacy, evidence):
+    # Algorithm to evaluate the score of a sub-argument
+    # This should include assessment based on provided evidence
+    # Placeholder for implementation
     score = 0
-    
-    # Iterate over each logical fallacy
-    for fallacy in logical_fallacies:
-        # Evaluate the score of the sub-argument for the given logical fallacy
-        sub_argument_score = evaluate_sub_argument_score(argument, fallacy)
-        
-        # Add the score of the sub-argument for the given logical fallacy to the logical fallacy score
-        score += sub_argument_score
-    
-    # Return the logical fallacy score for the argument
+    # Implement logic to calculate score
+    # ...
     return score
 
-# Allow users to flag arguments that may contain logical fallacies
-flagged_arguments = []
+# Function to evaluate overall logical fallacy score for an argument
+def evaluate_argument_score(argument, evidence):
+    score = 0
+    for fallacy in logical_fallacies:
+        sub_argument_score = evaluate_sub_argument_score(argument, fallacy, evidence.get(fallacy, []))
+        score += sub_argument_score
+    return score
 
-# Enable users to share evidence and reasoning to support or weaken the belief that the argument contains a logical fallacy
-argument_evidence = {}
+# Users flag arguments and provide evidence for potential logical fallacies
+flagged_arguments = {} # Format: {argument: evidence_dict}
+# Example: flagged_arguments = {"Argument1": {"ad hominem": [evidence1, evidence2], "red herring": [evidence3]}}
 
-# Develop a system to automatically flag arguments that are similar to other statements already flagged as containing a logical fallacy
-similar_arguments = {}
+# Automated system to identify similar arguments already flagged
+# Placeholder for implementation
+similar_arguments = {} # Format: {argument: [similar_argument1, similar_argument2, ...]}
 
-# Create a machine learning algorithm to detect language patterns that may indicate a particular fallacy
-fallacy_detector = YourFallacyDetector()
+# Placeholder for machine learning algorithm to detect logical fallacies
+class FallacyDetector:
+    def detect(self, argument):
+        # Implement detection logic
+        # ...
+        return detected_fallacies
 
-# Evaluate the logical fallacy score for each argument flagged as containing a logical fallacy
-for argument in flagged_arguments:
-    # Evaluate the logical fallacy score for the argument
-    argument_score = evaluate_argument_score(argument)
-    
-    # Assign the logical fallacy score confidence interval for the argument
+fallacy_detector = FallacyDetector()
+
+# Evaluating logical fallacy scores for flagged arguments
+for argument, evidence in flagged_arguments.items():
+    argument_score = evaluate_argument_score(argument, evidence)
+    # Determine confidence interval
     if argument_score < -2:
         confidence_interval = "Very likely fallacious"
     elif argument_score < 0:
@@ -88,66 +85,100 @@ for argument in flagged_arguments:
         confidence_interval = "Possibly sound"
     else:
         confidence_interval = "Very likely sound"
-    
-    # Store the argument and its logical fallacy score
+    # Store results
     argument_scores[argument] = {'score': argument_score, 'confidence_interval': confidence_interval}
+
 ```
 
 Here is code for YourFallacyDetector: 
 
 ```Python
 import re
+import spacy
 
-class YourFallacyDetector:
+class EnhancedFallacyDetector:
     
     def __init__(self):
+        # Load an NLP model from spaCy for contextual analysis
+        self.nlp = spacy.load("en_core_web_sm")
+
         self.fallacies = {
-            'ad hominem': ['ad hominem', 'personal attack', 'poisoning the well'],
-            'appeal to authority': ['appeal to authority', 'argument from authority'],
-            'red herring': ['red herring', 'diversion', 'smoke screen'],
-            'false cause': ['false cause', 'post hoc ergo propter hoc', 'correlation vs causation']
+            'ad hominem': ['ad hominem', 'personal attack', 'character assault'],
+            'appeal to authority': ['appeal to authority', 'argument from authority', 'expert says'],
+            'red herring': ['red herring', 'diversion', 'irrelevant'],
+            'false cause': ['false cause', 'post hoc', 'correlation is not causation']
         }
-        
-        self.patterns = {}
-        for fallacy, keywords in self.fallacies.items():
-            self.patterns[fallacy] = re.compile(r'\b(?:%s)\b' % '|'.join(keywords), re.IGNORECASE)
-    
+
+        self.patterns = {fallacy: re.compile(r'\b(?:%s)\b' % '|'.join(keywords), re.IGNORECASE)
+                         for fallacy, keywords in self.fallacies.items()}
+
     def detect_fallacy(self, text):
         results = {}
-        for fallacy, pattern in self.patterns.items():
-            match = pattern.search(text)
-            if match:
-                results[fallacy] = match.group()
+        doc = self.nlp(text)
+        for sent in doc.sents:
+            for fallacy, pattern in self.patterns.items():
+                if pattern.search(sent.text):
+                    results[fallacy] = results.get(fallacy, []) + [sent.text]
         return results
+
 ```
 
-With this code, you can call the detect_fallacy method on any piece of text and it will return a dictionary of detected fallacies and the specific keyword that triggered the detection. For example:
+With this code, you can call the detect_fallacy method on any text, and it will return a dictionary of detected fallacies and the specific keyword that triggered the detection. For example:
 
-```scss
-detector = YourFallacyDetector()
+import re
+import spacy
 
-text = "You can't trust anything he says because he's a convicted criminal."
-results = detector.detect_fallacy(text)
-print(results)  # {'ad hominem': 'convicted criminal'}
+class ImprovedFallacyDetector:
+    
+    def __init__(self):
+        # Initialize spaCy for contextual natural language processing
+        self.nlp = spacy.load("en_core_web_sm")
 
-text = "Dr. Smith said it, so it must be true."
-results = detector.detect_fallacy(text)
-print(results)  # {'appeal to authority': 'Dr. Smith'}
+        # Define common logical fallacies and associated keywords
+        self.fallacies = {
+            'ad hominem': ['ad hominem', 'personal attack', 'character assassination'],
+            'appeal to authority': ['appeal to authority', 'argument from authority', 'expert opinion'],
+            'red herring': ['red herring', 'diversion', 'distract', 'sidetrack'],
+            'false cause': ['false cause', 'post hoc', 'correlation is not causation', 'causal fallacy']
+        }
 
-text = "I know I made a mistake, but what about all the good things I've done for the company?"
-results = detector.detect_fallacy(text)
-print(results)  # {'red herring': 'what about all the good things I\'ve done for the company'}
+        # Compile regex patterns for each fallacy
+        self.patterns = {fallacy: re.compile(r'\b(?:%s)\b' % '|'.join(keywords), re.IGNORECASE)
+                         for fallacy, keywords in self.fallacies.items()}
 
-text = "I wore my lucky socks, and then we won the game, so my socks must have caused the win."
-results = detector.detect_fallacy(text)
-print(results)  # {'false cause': 'my socks'}
+    def detect_fallacy(self, text):
+        # Process the text with spaCy for sentence-level analysis
+        doc = self.nlp(text)
+        results = {}
+        for sent in doc.sents:
+            for fallacy, pattern in self.patterns.items():
+                if pattern.search(sent.text):
+                    # Store the sentence text as evidence of the fallacy
+                    results[fallacy] = results.get(fallacy, []) + [sent.text]
+        return results
+
+# Example usage
+detector = ImprovedFallacyDetector()
+
+texts = [
+    "You can't trust anything he says because he's a convicted criminal.",
+    "Dr. Smith said it, so it must be true.",
+    "I know I made a mistake, but what about all the good things I've done for the company?",
+    "I wore my lucky socks, and then we won the game, so my socks must have caused the win."
+]
+
+for text in texts:
+    results = detector.detect_fallacy(text)
+    print(results)
+
 ```
 
-## Path Forward
-1. A large and diverse dataset: To train the machine learning models used in the system, it would be helpful to have a large and diverse dataset of examples of logical fallacies. This dataset would ideally include examples from a wide range of domains (e.g., politics, business, science) and from different types of media (e.g., news articles, social media posts, speeches).
+## Future Development Strategy
 
-2. Domain-specific knowledge: Some types of logical fallacies may be more common in certain domains than others. For example, ad hominem attacks may be more common in political discourse than in scientific research. To improve the accuracy of the system, it would be helpful to incorporate domain-specific knowledge into the algorithms.
+1. **Expansive and Varied Data Collection**: For the practical training of machine learning models in the system, acquiring a comprehensive and varied dataset is crucial. This dataset should encompass a broad spectrum of logical fallacy examples from diverse fields such as politics, business, and science, and varied media sources, including news articles, social media content, and public speeches.
 
-3. Human input and feedback: While machine learning algorithms can be very effective at detecting patterns in large datasets, they may still make mistakes or miss certain nuances. To address this, the system could incorporate human input and feedback. For example, users could flag examples of logical fallacies that the system missed, or provide feedback on examples that were flagged incorrectly.
+2. **Incorporation of Field-Specific Insights**: Given the varying prevalence of certain logical fallacies across different domains, integrating specialized knowledge into the algorithms can enhance detection accuracy. For instance, ad hominem attacks are typically more rampant in political arenas than in scientific discourse. Tailoring the system to recognize such domain-specific patterns would significantly improve its effectiveness.
 
-4. Continual improvement: Like any machine learning system, the logical fallacy detection system would benefit from continual improvement over time. This could involve collecting new data, refining the algorithms, and incorporating feedback from users. As the system improves, it could become more accurate and effective at identifying logical fallacies, which could ultimately lead to better decision-making and more informed public discourse.
+3. **Integration of Human Oversight and Feedback**: Although machine learning algorithms are adept at identifying patterns in extensive datasets, they are not infallible and may overlook subtleties or commit errors. To mitigate this, the system should embrace human intervention and feedback mechanisms. This could involve allowing users to pinpoint overlooked logical fallacies or to correct misidentified instances, thereby refining the system's accuracy.
+
+4. **Ongoing System Enhancement**: The nature of machine learning systems is such that they consistently benefit from iterative refinement and enhancement. This process would entail the continuous aggregation of new data, the fine-tuning of algorithmic approaches, and the assimilation of user feedback. Over time, these efforts would culminate in a more precise and efficient system capable of adeptly pinpointing logical fallacies, thereby contributing to more reasoned decision-making and a better-informed public discourse.

@@ -1,14 +1,12 @@
-Here's an edited version of the text:
-
 Traditional web search results rely on Google's PageRank algorithm, which measures the number and quality of links to a website to determine its relevance and importance. However, this method does not directly assess the strength and validity of the arguments presented within the content itself. ReasonRank, an adaptation of Google's PageRank Algorithm, addresses this limitation by evaluating the strength and validity of individual arguments within a pro/con forum.
 
-ReasonRank adjusts the algorithm to consider both the quantity and quality of reasons to agree or disagree, along with their corresponding sub-arguments. This allows for more persuasive arguments to be assigned greater importance, similar to how PageRank assesses the quality of links by the number and quality of links to their sub-links.
+ReasonRank adjusts the algorithm to consider the quantity and quality of reasons to agree or disagree, along with their corresponding sub-arguments. This allows for more persuasive arguments to be assigned greater importance, similar to how PageRank assesses the quality of links by the number and quality of links to their sub-links.
 
-ReasonRank can be used to evaluate specialized pro-con arguments that address whether an argument would necessarily strengthen or weaken the conclusion, as well as if an argument is verified, logically sound, or significant.
+ReasonRank can evaluate specialized pro-con arguments that address whether an argument would necessarily strengthen or weaken the conclusion, as well as if an argument is verified, logically sound, or significant.
 
 Using ReasonRank in a pro/con forum would be an effective way to evaluate the strength and impact of individual arguments, ensuring evaluations are objective, transparent, and reliable. To further enhance the process, user feedback (votes) can be incorporated to refine the scores over time and ensure the strongest arguments rise to the top.
 
-ReasonRank, in combination with user feedback and open discussion, has the potential to revolutionize the way we evaluate arguments and make decisions by providing a more direct assessment of argument quality and relevance.
+ReasonRank, combined with user feedback and open discussion, can revolutionize the way we evaluate arguments and make decisions by providing a more direct assessment of argument quality and relevance.
 
 ## Variables Needed to Program ReasonRank
 

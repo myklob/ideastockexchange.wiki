@@ -1,9 +1,3 @@
-Here’s a **cleaned-up and more readable Markdown version** of your *Automated Conflict Resolution Platform* page.
-It keeps all the technical depth but organizes it so visitors can **scan high-level ideas first** and expand into details when they want.
-
----
-
-````markdown
 # Automated Conflict Resolution Platform
 
 A **systematic, discourse-driven platform** for resolving disputes — inspired by Wikipedia’s collaborative editing model but designed for **structured, evidence-based decision-making**.

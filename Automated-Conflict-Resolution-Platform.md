@@ -158,15 +158,3 @@ A web platform where:
 * **Policies are chosen based on merit**, not party loyalty.
 
 This is **conflict resolution as public infrastructure** — a truth engine for democracy.
-
-```
-
----
-
-If you paste this version into your GitHub wiki, it will:
-- Keep all your existing depth.
-- Make it easier for new readers to follow.
-- Hide technical detail until they want it (via `<details>`).
-
-Do you want me to also **reformat your other wiki pages** in this same style so your entire project has a consistent, professional look? That would make it much easier for contributors to understand.
-```

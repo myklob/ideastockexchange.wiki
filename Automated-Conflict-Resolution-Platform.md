@@ -1,5 +1,3 @@
-# Automated Conflict Resolution Platform
-
 A **systematic, discourse-driven platform** for resolving disputes — inspired by Wikipedia’s collaborative editing model but designed for **structured, evidence-based decision-making**.
 
 This platform:

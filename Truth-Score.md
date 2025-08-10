@@ -2,7 +2,7 @@
 
 The **Truth Score** quantifies the strength of an argument by combining two key measures:
 
-1. **[Logical Fallacy Score](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/14XmYT4seJJsG8a0v-E4MI3GiGNJk57s2/edit)** – Evaluates the extent to which an argument relies on logical fallacies.
+1. **[Logical Fallacy Score](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1FkEbfeEgEkR9-L2LsaFgUeXIJM1j83Rt/edit)** – Evaluates the extent to which an argument relies on logical fallacies.
 2. **[Evidence Verification Score](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1Q6VmxCxMqRCIUhp4ErrI4txKeacq88AK/edit)** – Measures how strongly a claim is supported by independent, replicable evidence (e.g., blind studies, scenario comparisons).
 
 By integrating these scores, we can more accurately assess the rationality and validity of an argument.

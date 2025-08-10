@@ -1,33 +1,69 @@
-Welcome to the ideastockexchange wiki!
+# Welcome to the Idea Stock Exchange Wiki
 
-# [ReasonRank: Google's PageRank for Arguments](https://github.com/myklob/ideastockexchange/wiki/ReasonRank:-Google's-PageRank-for-Arguments)
-Google's PageRank algorithm can be repurposed to assess the strength of arguments presented in pro/con debates. This method effectively ties the credibility of a final conclusion to its supporting arguments, mirroring how PageRank assigns website importance based on backlinks.
+We’re building an open, evidence-based platform to **rank arguments, measure belief strength, and automate conflict resolution** — bringing structure to online debate.
 
-# [Quantifying Reason: The Power of Truth Scores](https://github.com/myklob/ideastockexchange/wiki/Quantifying-Reason:-The-Power-of-Truth-Scores)
+---
 
-Welcome to a revolutionary concept in argument evaluation - the direct integration of the scores for Logical Fallacy and the Evidence Verification. Our approach quantifies the strength of an argument by scrutinizing its logical integrity and empirical validation. The Logical Fallacy Score measures the impact of identified logical fallacies within an argument, while the Evidence Verification Score assesses the degree of independent corroboration, through rigorous methods like blind studies and scenario comparisons. Together, these scores not only elevate the accuracy and rationality of our beliefs but also promise a new era of intellectual discourse. We invite bright minds to join us in coding this vision into reality, unlocking the potential to change how we debate, learn, and grow.
+## [ReasonRank: Google's PageRank for Arguments](https://github.com/myklob/ideastockexchange/wiki/ReasonRank:-Google's-PageRank-for-Arguments)
+Google’s PageRank can be adapted to assess the strength of pro/con arguments.  
+Just as PageRank values a site based on the quality of links, **ReasonRank values conclusions based on the strength of supporting arguments** — factoring in logic, evidence, and relevance.
 
-# Mapping the Path to Truth: Leveraging [Linkage Scores](https://github.com/myklob/ideastockexchange/wiki/Evidence-to-Conclusion-Relevance-Score) for Evidence and Arguments
+---
 
-We're developing a revolutionary approach to rational discourse and decision-making, using Evidence-to-Conclusion and Argument-to-Conclusion Linkage Scores. Our method gauges the strength of causal relationships between evidence, arguments, and conclusions, determining their relevance and impact. It's grounded in the collective wisdom of pro/con arguments and the consensus on an evidence's relevance, all evaluated through an adaptation of Google's PageRank Algorithm. This project promises a new era in assessing validity and truth, harnessing the power of collective reasoning to clarify the path to better beliefs and decisions. Come join us in building this groundbreaking tool for the future of rational discourse. 
+## [Truth Score: Logical Fallacy + Evidence Verification](https://github.com/myklob/ideastockexchange/wiki/Truth-Score)
+We integrate two powerful measures:
+- **Logical Fallacy Score** — measures the degree and impact of fallacies in an argument.
+- **Evidence Verification Score** — evaluates how well the claim is supported by independent, rigorous evidence.
 
-# The Impact Algorithm: Decoding Argument Importance and Belief Impact Scores.
-[Argument Importance Score](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1vm0Pk7qGgaAABee6uE0m38AcNd9e2tMs/edit): Measures the degree to which a belief's truth relies on the truth of a particular argument, by comparing the performance of pro and con sub-arguments and determining whether it is the primary deciding factor in the belief's strength. The pro/con arguments are evaluated using [Google's PageRank Algorithm](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1MDstbDMtgqKrVIf6W_PUZRWCuHItUzCd/edit). 
+Combined, these scores **quantify argument credibility** and encourage reasoning grounded in both logic and verifiable fact.
 
-[Belief Impact Score (BIS)](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1r5uiB0ZCheL-rEmRwbE7wOjTSWRbLOGf/edit): Evaluates arguments by assessing their strength in components. It combines the Argument Impact Score and cost-benefit analysis to determine the impact of accepting a belief. The BIS helps identify essential beliefs for society and those with the greatest potential for improving culture. Users gather beliefs and reasons and assess argument strength using linkage scores. A user-friendly template collects necessary information, stored in a database. Scoring algorithms consider costs, benefits, risks, sources of information, consensus level, and other factors. Scores are normalized to add up to 100% and presented using a web interface. The pro/con arguments are evaluated using [Google's PageRank Algorithm](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1MDstbDMtgqKrVIf6W_PUZRWCuHItUzCd/edit).
+---
 
-# Redundancy: Discourse De-duplication
-[Equivalency Score](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1byng1eOcY1ppww15qMqo3s9DwuKMlXVz/edit): Initially determined by semantic similarity metrics and machine learning algorithms, this score is also subjected to our pro/con argument evaluation process. Specific to equivalency, users can submit and vote on reasons why beliefs are similar or superior to the other. We track the performance of these arguments and related up/down votes (or other measures of user approval) to increase confidence in the equivalency score, similar to how stock prices are tracked over time. These are used to group similar ways of saying the same thing and develop "unique scores" when similar arguments are used to support the same topic, resulting in redundancy.  The pro/con arguments are evaluated using [Google's PageRank Algorithm](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1MDstbDMtgqKrVIf6W_PUZRWCuHItUzCd/edit). 
-[Better Ways of Saying the Same thing](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1yNKqY25n4_WwdgnCOiW6cYNil8HTMb7H/edit): Listing and scoring this helps users find other beliefs that express the same idea as the one they are looking at. It is based on the Belief and Equivalency scores discussed earlier. When users click on a belief, they will see a list of similar beliefs sorted by this score. They can also browse these beliefs separately by their individual Equivalency or overall Belief scores. The pro/con arguments are evaluated using [Google's PageRank Algorithm](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1MDstbDMtgqKrVIf6W_PUZRWCuHItUzCd/edit).
+## [Linkage Scores: Connecting Evidence to Conclusions](https://github.com/myklob/ideastockexchange/wiki/Evidence-to-Conclusion-Relevance-Score)
+Our system measures the **relevance and causal strength** between evidence, intermediate arguments, and final conclusions.  
+The method:
+- Weighs each link in the reasoning chain.
+- Uses an adapted PageRank model to reflect collective judgment on relevance.
 
-# [Automated Conflict Resolution](https://github.com/myklob/ideastockexchange/wiki/Automated-Conflict-Resolution):
-Automated conflict resolution and collective intelligence techniques can foster democratic values, enhance online interactions, and promote healthier decision-making. By focusing on [objective criteria](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1QKE1_z4d58ZPVSvfHYdpkiPszBPG8Ukz/edit), [prioritizing interests over positions](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1E3yCPTtJQY9IlWg7JrLtTtwlNNTJUK6c/edit), and pursuing [mutual gain](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1tS20NXnxbYfYHfhoNZSAnStyGW4La__U/edit), solutions can be collectively evaluated using [ReasonRank, our version of Google's PageRank](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1MDstbDMtgqKrVIf6W_PUZRWCuHItUzCd/edit). Scores will be generated to determine each proposal's likelihood of resolving conflict, factoring in aspects such as [conflict resolution probability](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1Pp5qucmL2ytPVF_jChUbGJHpwvFxiqR8/edit). The Resolution likelihood will be determined using an analysis of pro/con arguments of reasons why the proposal will meet the [valid interest](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1E3yCPTtJQY9IlWg7JrLtTtwlNNTJUK6c/edit) of each side and the [degree to which each side is motivated by valid interests](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1E3yCPTtJQY9IlWg7JrLtTtwlNNTJUK6c/edit). Conflict resolution probability will also address the [required compromise level](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/19kpPFx2EOlKgNe3rDuyG8FBM2q96zb7J/edit), an analysis of [costs and benefits](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1-7fpBWMJFWpk5uJq0S6POjvCG7xX9rLx/edit), and other significant obstacles to resolution.
+---
 
-# [Belief Stability Confidence Score](https://github.com/myklob/ideastockexchange/wiki/Confidence-Stability-Scores)
-The Belief Stability Confidence Score (BSCS) gauges the consistency and trustworthiness of a belief's score over time. Considering the number of unresolved pro/con branches (or sub-arguments), this would track the belief's stability over time. The goal is to represent a consensus that an interested, focused, representative group of knowledgeable, rational users would reach. This involves using conflict resolution, formal logic, cost-benefit analysis techniques, and tools to monitor and promote these methods. We would reverse engineer the types of algorithms that enable obvious conclusions, such as the widely accepted wrongness of theft, pollution, and murder. For example, suppose we count reasons to disagree, with reasons to disagree as reasons to agree (the double negative). In that case, I am currently agnostic about how much to reduce an argument's contribution proportional to its distance from the original belief. This argument would be two levels removed from the conclusion. Should it provide at most 1/2 (1/n) of its points? We'll have to play with it. However, a belief that has had thousands of hours of analysis with a stable score means much more than a belief that has had 1 hour of analysis with a stable score. We can quantify that now, but I fear losing people by getting into the weeds too much. 
+## [Impact Algorithm: Argument Importance & Belief Impact Scores](https://github.com/myklob/ideastockexchange/wiki/Confidence-Stability-Scores)
+- **Argument Importance Score** — measures how much a belief depends on a specific argument.
+- **Belief Impact Score (BIS)** — combines argument strength with cost-benefit analysis to assess the real-world consequences of accepting a belief.
 
-# [Truth Score: Integrating Logical Fallacy and Evidence Verification Scores](https://github.com/myklob/ideastockexchange/wiki/Truth-Score)
-Welcome to a revolutionary concept in argument evaluation - the integration of the Logical Fallacy Score and the Evidence Verification Score. Our approach quantifies the strength of an argument by scrutinizing its logical integrity and empirical validation. The Logical Fallacy Score measures the impact of identified logical fallacies within an argument, while the Evidence Verification Score assesses the degree of independent corroboration, through rigorous methods like blind studies and scenario comparisons. Together, these scores not only elevate the accuracy and rationality of our beliefs but also promise a new era of intellectual discourse. We invite bright minds to join us in coding this vision into reality, unlocking the potential to change how we debate, learn, and grow. 
-In assessing the strength of an argument, two important scores to consider are the [Logical Fallacy Score](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/14XmYT4seJJsG8a0v-E4MI3GiGNJk57s2/edit) and [Evidence Verification Score](https://sites.google.com/d/1f62q1ZSjo3Kcb7Pj5OHCNTEfaacTWuKD/p/1Q6VmxCxMqRCIUhp4ErrI4txKeacq88AK/edit). The Logical Fallacy Score reflects the relative performance of sub-arguments that point out a specific logical fallacy used in the top-level argument. Meanwhile, the Evidence Verification Score indicates the degree to which the belief has been independently verified, such as through blind or double-blind studies and the number and similarity of scenarios. By taking into account these scores, we can arrive at more informed and rational beliefs.
+These scores help identify the **most influential arguments** and the beliefs that most affect society.
 
+---
 
+## [Redundancy Reduction: Discourse De-duplication](https://github.com/myklob/ideastockexchange/wiki/Better-Ways-of-Saying-the-Same-thing)
+We group equivalent or highly similar arguments so debates stay **focused and concise**.
+- **Equivalency Score** — calculated using semantic similarity + argument performance.
+- Displays “better ways of saying the same thing” to reduce clutter.
+
+---
+
+## [Automated Conflict Resolution](https://github.com/myklob/ideastockexchange/wiki/Automated-Conflict-Resolution)
+Our conflict-resolution engine:
+- Focuses on **interests, not positions**.
+- Evaluates solutions against **objective criteria**.
+- Scores proposals on **resolution likelihood**, factoring in cost-benefit trade-offs and compromise requirements.
+
+---
+
+## [Belief Stability Confidence Score](https://github.com/myklob/ideastockexchange/wiki/Confidence-Stability-Scores)
+Measures how stable a belief’s score is over time based on:
+- Depth of analysis.
+- Unresolved sub-arguments.
+- Stability across repeated evaluations.
+
+A belief with **thousands of hours of stable analysis** carries more weight than one quickly assessed.
+
+---
+
+## The Vision
+By combining **crowdsourced reasoning** with structured scoring systems, we aim to:
+- Make arguments **searchable, comparable, and ranked**.
+- Show the **strongest and weakest points** for any belief.
+- Foster productive, respectful, evidence-based debate.
+
+> **Join us** in building the internet’s “truth infrastructure” — where better arguments rise, weaker ones fall, and decisions are made with clarity.
